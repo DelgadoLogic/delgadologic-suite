@@ -25,7 +25,7 @@ All installers target **Windows 10 (version 1607 / build 14393+) and Windows 11 
 
 | Product | Version | Edition / Pricing | Size (Bytes) | SHA-256 Checksum | Direct Download / WinGet |
 | :--- | :--- | :--- | ---: | :--- | :--- |
-| **OmniHub** | `v1.0.0` | **$0.00 Forever** | `10,518,528` | `F6B36A23568FD27742A096DE515448B6A75B6FB5EB986262F84B1B7A7889CA8E` | [`OmniHubSetup.exe`](https://delgadologic.tech/downloads/OmniHubSetup.exe)<br>`winget install DelgadoLogic.OmniHub` |
+| **OmniHub** | `v1.0.0` | **$0.00 Forever** | `10,518,528` | `F48B03FB255BB1861405934FE76E1DB3D0B25DC6977E3D5DC73C4F4359DB4C8A` | [`OmniHubSetup.exe`](https://delgadologic.tech/downloads/OmniHubSetup.exe)<br>`winget install DelgadoLogic.OmniHub` |
 | **LogicFlow** | `v1.0.0` | **Free ($0 Personal)** · Community ($0 Opt-In) · Pro Launching in 2027 ($19.99 / $14.99 Launch Offer) | `184,792,064` | `45990406C8EF85DF80F1B800E8ABC469F324E7B70497B968689AB449AFB050B3` | [`LogicFlowSetup.exe`](https://delgadologic.tech/downloads/LogicFlowSetup.exe)<br>`winget install DelgadoLogic.LogicFlow` |
 | **Aeon Browser** | `v0.23.0` | **Free Developer Preview ($0 Forever, Unlimited Local AI)** · Pro Launching in 2027 ($2.99/mo or $24.99/yr) | `34,383,360` | `9F684DDDB288C0D48C6F40265B24F1B02238D45842E896D14B3484E19FEDFA5E` | [`AeonSetup.exe`](https://delgadologic.tech/downloads/AeonSetup.exe)<br>`winget install DelgadoLogic.AeonBrowser` |
 

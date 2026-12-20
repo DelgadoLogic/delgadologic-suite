@@ -24,7 +24,7 @@ All notable public release changes across **OmniHub**, **LogicFlow**, and **Aeon
 
 ## OmniHub `v1.0.0` — Stable (2026-12-09)
 
-- **Installer**: `OmniHubSetup.exe` (`10,518,528` bytes · SHA-256 `F6B36A23568FD27742A096DE515448B6A75B6FB5EB986262F84B1B7A7889CA8E`)
+- **Installer**: `OmniHubSetup.exe` (`10,518,528` bytes · SHA-256 `F48B03FB255BB1861405934FE76E1DB3D0B25DC6977E3D5DC73C4F4359DB4C8A`)
 - **Free Forever (`$0.00`) .NET 10.0 LTS Command Center**:
   - Global `Alt+Space` floating launcher across installed apps, files, 16+ allowlisted `lf.exe` diagnostics, live Aeon Browser tabs, and `@ai` local copilot queries.
   - Shared GGUF AI Model Vault (`Gemma 4 E2B/E4B`, `Qwen3-4B`, `bge-small-en-v1.5`) with hardware-aware recommendations and zero-copy NTFS `CreateHardLinkW` deduplication.
