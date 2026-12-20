@@ -1,0 +1,31 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.12.0.schema.json
+
+PackageIdentifier: DelgadoLogic.OmniHub
+PackageVersion: 1.0.0
+PackageLocale: en-US
+Publisher: Delgado Creative Enterprises LLC d/b/a DelgadoLogic
+PublisherUrl: https://delgadologic.tech
+PublisherSupportUrl: https://delgadologic.tech/support
+PrivacyUrl: https://delgadologic.tech/legal/privacy
+Author: Manuel Alejandro Delgado
+PackageName: DelgadoLogic OmniHub
+PackageUrl: https://delgadologic.tech/omnihub
+License: Proprietary
+LicenseUrl: https://delgadologic.tech/legal/terms
+Copyright: Copyright (c) 2026 Delgado Creative Enterprises LLC d/b/a DelgadoLogic
+ShortDescription: Unified .NET 10 LTS desktop command center for LogicFlow and Aeon Browser with Alt+Space launcher, GGUF AI model vault, local MCP hub, and Ed25519 updates.
+Description: |-
+  DelgadoLogic OmniHub ($0.00 forever) is the unified .NET 10 LTS Windows desktop command center for the DelgadoLogic ecosystem.
+  Features an instant Alt+Space universal launcher for apps, files, 16+ LogicFlow CLI actions, live Aeon Browser tabs, and @ai local copilot queries; hardware-aware Gemma 4 and Qwen3-4B GGUF model downloads with NTFS hard-link deduplication; a 1-click Unified Local MCP Hub for Claude, Cursor, VS Code, Antigravity, and Windows 11 Agent Registry (odr.exe); HyperStore .lfc snapshots; and fail-closed Ed25519 + SHA-256 update verification with zero telemetry by default.
+Moniker: omnihub
+Tags:
+  - ai
+  - delgadologic
+  - gguf
+  - launcher
+  - mcp
+  - privacy
+  - productivity
+  - utility
+ManifestType: defaultLocale
+ManifestVersion: 1.12.0

@@ -1,0 +1,32 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.12.0.schema.json
+
+PackageIdentifier: DelgadoLogic.OmniHub
+PackageVersion: 1.0.0
+Platform:
+  - Windows.Desktop
+MinimumOSVersion: 10.0.14393.0
+InstallerType: exe
+Scope: user
+InstallModes:
+  - interactive
+  - silent
+  - silentWithProgress
+InstallerSwitches:
+  Silent: /VERYSILENT
+  SilentWithProgress: /SILENT
+  InstallLocation: --install-dir "<INSTALLPATH>"
+UpgradeBehavior: install
+Dependencies:
+  PackageDependencies:
+    - PackageIdentifier: Microsoft.DotNet.DesktopRuntime.10
+AppsAndFeaturesEntries:
+  - DisplayName: DelgadoLogic OmniHub
+    DisplayVersion: 1.0.0
+    Publisher: Delgado Creative Enterprises LLC d/b/a DelgadoLogic
+ReleaseDate: 2026-12-09
+Installers:
+  - Architecture: x64
+    InstallerUrl: https://delgadologic.tech/downloads/OmniHubSetup.exe
+    InstallerSha256: F6B36A23568FD27742A096DE515448B6A75B6FB5EB986262F84B1B7A7889CA8E
+ManifestType: installer
+ManifestVersion: 1.12.0

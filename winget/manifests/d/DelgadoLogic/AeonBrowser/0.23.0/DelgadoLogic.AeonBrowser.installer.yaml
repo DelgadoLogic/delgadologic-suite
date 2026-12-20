@@ -1,0 +1,37 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.12.0.schema.json
+
+PackageIdentifier: DelgadoLogic.AeonBrowser
+PackageVersion: 0.23.0
+Platform:
+  - Windows.Desktop
+MinimumOSVersion: 10.0.14393.0
+InstallerType: exe
+Scope: user
+InstallModes:
+  - interactive
+  - silent
+  - silentWithProgress
+InstallerSwitches:
+  Silent: /VERYSILENT
+  SilentWithProgress: /SILENT
+  InstallLocation: --install-dir "<INSTALLPATH>"
+UpgradeBehavior: install
+Protocols:
+  - aeon
+FileExtensions:
+  - htm
+  - html
+  - pdf
+  - svg
+  - webp
+AppsAndFeaturesEntries:
+  - DisplayName: Aeon Browser
+    DisplayVersion: 0.23.0
+    Publisher: Delgado Creative Enterprises LLC d/b/a DelgadoLogic
+ReleaseDate: 2026-12-09
+Installers:
+  - Architecture: x64
+    InstallerUrl: https://delgadologic.tech/downloads/AeonSetup.exe
+    InstallerSha256: 9F684DDDB288C0D48C6F40265B24F1B02238D45842E896D14B3484E19FEDFA5E
+ManifestType: installer
+ManifestVersion: 1.12.0

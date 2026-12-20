@@ -1,0 +1,66 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.DelgadoLogic/delgadologic-suite",
+  "title": "DelgadoLogic Unified MCP Suite",
+  "description": "Unified 55-tool local MCP hub for Aeon Browser, OmniHub RAG, Sentinel Verify, and Game-Sync.",
+  "version": "0.23.0",
+  "websiteUrl": "https://browseaeon.com",
+  "icons": [
+    {
+      "src": "https://browseaeon.com/aeon_256.png",
+      "mimeType": "image/png",
+      "sizes": ["256x256"],
+      "theme": "dark"
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/DelgadoLogic/delgadologic-suite",
+    "source": "github",
+    "subfolder": "mcp"
+  },
+  "packages": [
+    {
+      "registryType": "npm",
+      "registryBaseUrl": "https://registry.npmjs.org",
+      "identifier": "@delgadologic/aeon-mcp",
+      "version": "0.23.0",
+      "runtimeHint": "npx",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ],
+  "_meta": {
+    "io.modelcontextprotocol.registry/publisher-provided": {
+      "publisher": "Delgado Creative Enterprises LLC d/b/a DelgadoLogic",
+      "suite": "delgadologic-suite",
+      "toolCount": 55,
+      "entrypoint": "dist/index.js",
+      "minimumAge": "18+",
+      "windowsOdr": {
+        "cli": "odr.exe",
+        "manifestVersion": "1.0",
+        "serverId": "io.github.DelgadoLogic.delgadologic-suite",
+        "platforms": ["win32-x64"],
+        "mcp_config": {
+          "command": "node",
+          "args": ["dist/index.js"]
+        },
+        "namedPipes": [
+          "\\\\.\\pipe\\aeon-agent",
+          "\\\\.\\pipe\\delgadologic-omnihub",
+          "\\\\.\\pipe\\delgadologic-sentinel"
+        ],
+        "localBrokerUrl": "http://127.0.0.1:38145"
+      }
+    },
+    "com.microsoft.windows.odr": {
+      "manifest_version": "1.0",
+      "server_id": "io.github.DelgadoLogic.delgadologic-suite",
+      "mcp_config": {
+        "command": "node",
+        "args": ["dist/index.js"]
+      }
+    }
+  }
+}

@@ -1,0 +1,34 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.12.0.schema.json
+
+PackageIdentifier: DelgadoLogic.AeonBrowser
+PackageVersion: 0.23.0
+PackageLocale: en-US
+Publisher: Delgado Creative Enterprises LLC d/b/a DelgadoLogic
+PublisherUrl: https://delgadologic.tech
+PublisherSupportUrl: https://delgadologic.tech/support
+PrivacyUrl: https://delgadologic.tech/legal/privacy
+Author: Manuel Alejandro Delgado
+PackageName: Aeon Browser
+PackageUrl: https://delgadologic.tech/aeon
+License: Proprietary
+LicenseUrl: https://delgadologic.tech/legal/terms
+Copyright: Copyright (c) 2026 Delgado Creative Enterprises LLC d/b/a DelgadoLogic
+ShortDescription: Privacy-first AI-native browser with 128,000+ C++ Shields rules, ByeDPI + Tor/Snowflake bridge, MV3 extensions, local GGUF AI, and Alt+T page translation.
+Description: |-
+  Aeon Browser v0.23.0 is a local-first, privacy-hardened AI browser by DelgadoLogic.
+  Aeon Free ($0.00 forever) includes 128,000+ native C++ ad/tracker rules with non-blocking DoH CNAME uncloaking, built-in Rust ByeDPI TLS SNI splitting, embedded Arti Tor + .onion v3, bundled Snowflake WebRTC censorship bridge (China/Iran/GFW), Psiphon/Shadowsocks Firewall Mode, Custom SOCKS5 upstream proxy chaining, Manifest V3 extension support (Bitwarden, 1Password, Dark Reader), 1-click Chrome/Edge/Brave/Firefox/Zen importer, Alt+T Local AI Page Translation, Windows COM native spellcheck, Camoufox anti-fingerprinting shields, unlimited local on-device Gemma 4 GGUF and BYOK AI, WebMCP and AutoBrowse automation, Sentinel download verification, and Game-Sync tab hibernation.
+Moniker: aeon
+Tags:
+  - ai
+  - browser
+  - censorship-circumvention
+  - delgadologic
+  - extensions
+  - mcp
+  - privacy
+  - security
+  - tor
+  - webview2
+ReleaseNotesUrl: https://github.com/DelgadoLogic/delgadologic-suite/blob/main/CHANGELOG.md
+ManifestType: defaultLocale
+ManifestVersion: 1.12.0

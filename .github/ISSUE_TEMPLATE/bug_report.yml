@@ -1,0 +1,46 @@
+name: Bug Report
+description: Report a reproducible defect or crash in a DelgadoLogic product
+title: "[Bug]: "
+labels: ["bug", "triage"]
+body:
+  - type: dropdown
+    id: product
+    attributes:
+      label: Product
+      options:
+        - OmniHub
+        - LogicFlow
+        - Aeon Browser
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      placeholder: e.g. v1.0.0 / v0.23.0
+    validations:
+      required: true
+  - type: input
+    id: os
+    attributes:
+      label: Windows Version & Build
+      placeholder: e.g. Windows 11 24H2 (x64)
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Clear description of the bug and expected behavior.
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Steps to Reproduce
+      placeholder: |
+        1. Launch ...
+        2. Run ...
+        3. Observe error
+    validations:
+      required: true

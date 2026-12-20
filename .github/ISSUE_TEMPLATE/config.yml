@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security Vulnerability (Private)
+    url: mailto:security@delgadologic.tech
+    about: Do not disclose security vulnerabilities in public issues. Email security@delgadologic.tech or use Security Advisories.
+  - name: Support & Licensing Help
+    url: https://github.com/orgs/DelgadoLogic/discussions
+    about: Ask questions, request installation help, or contact support@delgadologic.tech.
