@@ -25,9 +25,9 @@ All installers target **Windows 10 (version 1607 / build 14393+) and Windows 11 
 
 | Product | Version | Edition / Pricing | Size (Bytes) | SHA-256 Checksum | Direct Download / WinGet |
 | :--- | :--- | :--- | ---: | :--- | :--- |
-| **OmniHub** | `v1.0.0` | **$0.00 Forever** | `10,518,528` | `F48B03FB255BB1861405934FE76E1DB3D0B25DC6977E3D5DC73C4F4359DB4C8A` | [`OmniHubSetup.exe`](https://delgadologic.tech/downloads/OmniHubSetup.exe)<br>`winget install DelgadoLogic.OmniHub` |
-| **LogicFlow** | `v1.0.0` | **Free ($0 Personal)** · Community ($0 Opt-In) · Pro Launching in 2027 ($19.99 / $14.99 Launch Offer) | `184,792,064` | `45990406C8EF85DF80F1B800E8ABC469F324E7B70497B968689AB449AFB050B3` | [`LogicFlowSetup.exe`](https://delgadologic.tech/downloads/LogicFlowSetup.exe)<br>`winget install DelgadoLogic.LogicFlow` |
-| **Aeon Browser** | `v0.23.0` | **Free Developer Preview ($0 Forever, Unlimited Local AI)** · Pro Launching in 2027 ($2.99/mo or $24.99/yr) | `34,383,360` | `9F684DDDB288C0D48C6F40265B24F1B02238D45842E896D14B3484E19FEDFA5E` | [`AeonSetup.exe`](https://delgadologic.tech/downloads/AeonSetup.exe)<br>`winget install DelgadoLogic.AeonBrowser` |
+| **OmniHub** | `v1.0.0` | **$0.00 Forever** | `10,518,528` | `E1F88AA368FA14205F50D9DCFD277C42250B22BFD83F723E086A5D9CDCC3ED1C` | [`OmniHubSetup.exe`](https://delgadologic.tech/downloads/OmniHubSetup.exe)<br>`winget install DelgadoLogic.OmniHub` |
+| **LogicFlow** | `v1.0.0` | **Free ($0 Personal)** · Community ($0 Opt-In) · Pro Launching in 2027 ($19.99 / $14.99 Launch Offer) | `184,793,600` | `F90B9B449DF8699E0CFE0EE06A5B2BD40B33A3304D68E888FDC7E22DD4DEB1DF` | [`LogicFlowSetup.exe`](https://delgadologic.tech/downloads/LogicFlowSetup.exe)<br>`winget install DelgadoLogic.LogicFlow` |
+| **Aeon Browser** | `v0.23.0` | **Free Developer Preview ($0 Forever, Unlimited Local AI)** · Pro Launching in 2027 ($2.99/mo or $24.99/yr) | `34,383,360` | `E3E64A05BB85882ACE8D923A4DFAA57D21C8CA444F23B55639F68472B83789DB` | [`AeonSetup.exe`](https://delgadologic.tech/downloads/AeonSetup.exe)<br>`winget install DelgadoLogic.AeonBrowser` |
 
 ### Verify Any Downloaded Installer in PowerShell
 
@@ -51,14 +51,14 @@ Every DelgadoLogic application compiles in the pinned RFC 8032 Ed25519 public ke
 
 ```text
 Raw 32-Byte Public Key (Hex):
-05fa079d2d35e2682ec7d7cd1f07b4cf344f12a568cb438e27ee6d56f7eeddae
+b10b3b89c78d09495927fffa30549180e05986bbb067d1647868ee98edaa0d7c
 
 Raw 32-Byte Public Key (Base64):
-BfoHnS014mgux9fNHwe0zzRPEqVoy0OOJ+5tVvfu3a4=
+sQs7iceNCUlZJ//6MFSRgOBZhruwZ9FkeGjumO2qDXw=
 
 SPKI PEM:
 -----BEGIN PUBLIC KEY-----
-MCowBQYDK2VwAyEABfoHnS014mgux9fNHwe0zzRPEqVoy0OOJ+5tVvfu3a4=
+MCowBQYDK2VwAyEAsQs7iceNCUlZJ//6MFSRgOBZhruwZ9FkeGjumO2qDXw=
 -----END PUBLIC KEY-----
 ```
 

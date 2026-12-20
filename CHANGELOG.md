@@ -6,7 +6,7 @@ All notable public release changes across **OmniHub**, **LogicFlow**, and **Aeon
 
 ## Aeon Browser `v0.23.0` — Developer Preview (2026-12-20)
 
-- **Installer**: `AeonSetup.exe` (`34,383,360` bytes · SHA-256 `9F684DDDB288C0D48C6F40265B24F1B02238D45842E896D14B3484E19FEDFA5E`)
+- **Installer**: `AeonSetup.exe` (`34,383,360` bytes · SHA-256 `E3E64A05BB85882ACE8D923A4DFAA57D21C8CA444F23B55639F68472B83789DB`)
 - **Censorship Circumvention & Smart SOCKS5 (`aeon_router.dll` AeonCE v2.0)**:
   - Bundled official Tor Project `snowflake-client.exe` (`v2.15.5`, BSD-3-Clause) and enabled `arti-client` (`0.48.0`) `pt-client`, `bridge-client`, and `onion-service-client` for zero-server-cost WebRTC domain-fronted Snowflake bridging (China/Iran/GFW) and native `.onion` v3 routing, with automatic direct-Tor → Snowflake failover.
   - Added built-in Rust user-mode ByeDPI TLS ClientHello SNI record splitting and direct-IP RFC 8484 DoH with poison-IP filtering.
@@ -24,7 +24,7 @@ All notable public release changes across **OmniHub**, **LogicFlow**, and **Aeon
 
 ## OmniHub `v1.0.0` — Stable (2026-12-09)
 
-- **Installer**: `OmniHubSetup.exe` (`10,518,528` bytes · SHA-256 `F48B03FB255BB1861405934FE76E1DB3D0B25DC6977E3D5DC73C4F4359DB4C8A`)
+- **Installer**: `OmniHubSetup.exe` (`10,518,528` bytes · SHA-256 `E1F88AA368FA14205F50D9DCFD277C42250B22BFD83F723E086A5D9CDCC3ED1C`)
 - **Free Forever (`$0.00`) .NET 10.0 LTS Command Center**:
   - Global `Alt+Space` floating launcher across installed apps, files, 16+ allowlisted `lf.exe` diagnostics, live Aeon Browser tabs, and `@ai` local copilot queries.
   - Shared GGUF AI Model Vault (`Gemma 4 E2B/E4B`, `Qwen3-4B`, `bge-small-en-v1.5`) with hardware-aware recommendations and zero-copy NTFS `CreateHardLinkW` deduplication.
@@ -35,7 +35,7 @@ All notable public release changes across **OmniHub**, **LogicFlow**, and **Aeon
 
 ## LogicFlow `v1.0.0` — Generous-First Stable Release (2026-12-09)
 
-- **Installer**: `LogicFlowSetup.exe` (`184,792,064` bytes · SHA-256 `45990406C8EF85DF80F1B800E8ABC469F324E7B70497B968689AB449AFB050B3`)
+- **Installer**: `LogicFlowSetup.exe` (`184,793,600` bytes · SHA-256 `F90B9B449DF8699E0CFE0EE06A5B2BD40B33A3304D68E888FDC7E22DD4DEB1DF`)
 - **Generous-First Edition Architecture (Self-Contained .NET 10.0 LTS)**:
   - **LogicFlow Free (`$0.00`, `ConsentLevel.None` — 0 telemetry)**: Unlocks all 8 interactive personal modules (Dashboard, Sentinel 16-rule Defender & Windows 11 24H2/25H2 Recall/Click-to-Do Hardener, Guardian `/boost` & Memory Optimizer, HyperStore `FastCDC` + `BLAKE3` + `Zstd` `.lfc` pack/unpack & NTFS WOF Game Vault, Resource Monitor, Toolbox, Lazarus file undelete, Registry Surgeon with `.reg` rollback) + unlimited local Gemma 4 E2B AI and `lf.exe` CLI (10 groups, 58 subcommands).
   - **LogicFlow Community (`$0.00`, voluntary opt-in)**: Pseudonymous `installId` diagnostics (0 IP persistence, self-service erasure) unlocking the Crowd-Sourced Driver Compatibility Index & Hardware Benchmarks; turning telemetry off reverts cleanly to Free with all personal tools unlocked.

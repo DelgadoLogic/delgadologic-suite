@@ -29,6 +29,6 @@ ReleaseDate: 2026-12-09
 Installers:
   - Architecture: x64
     InstallerUrl: https://delgadologic.tech/downloads/LogicFlowSetup.exe
-    InstallerSha256: 45990406C8EF85DF80F1B800E8ABC469F324E7B70497B968689AB449AFB050B3
+    InstallerSha256: F90B9B449DF8699E0CFE0EE06A5B2BD40B33A3304D68E888FDC7E22DD4DEB1DF
 ManifestType: installer
 ManifestVersion: 1.12.0

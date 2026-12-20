@@ -23,10 +23,10 @@ AppsAndFeaturesEntries:
   - DisplayName: DelgadoLogic OmniHub
     DisplayVersion: 1.0.0
     Publisher: Delgado Creative Enterprises LLC d/b/a DelgadoLogic
-ReleaseDate: 2026-12-09
+ReleaseDate: 2026-12-20
 Installers:
   - Architecture: x64
     InstallerUrl: https://delgadologic.tech/downloads/OmniHubSetup.exe
-    InstallerSha256: F48B03FB255BB1861405934FE76E1DB3D0B25DC6977E3D5DC73C4F4359DB4C8A
+    InstallerSha256: E1F88AA368FA14205F50D9DCFD277C42250B22BFD83F723E086A5D9CDCC3ED1C
 ManifestType: installer
 ManifestVersion: 1.12.0
