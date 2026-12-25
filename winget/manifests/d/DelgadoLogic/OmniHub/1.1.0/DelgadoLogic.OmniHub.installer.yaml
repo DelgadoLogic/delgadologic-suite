@@ -1,13 +1,12 @@
 # yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.12.0.schema.json
 
-PackageIdentifier: DelgadoLogic.LogicFlow
-PackageVersion: 1.0.0
+PackageIdentifier: DelgadoLogic.OmniHub
+PackageVersion: 1.1.0
 Platform:
   - Windows.Desktop
 MinimumOSVersion: 10.0.14393.0
 InstallerType: exe
-Scope: machine
-ElevationRequirement: elevatesSelf
+Scope: user
 InstallModes:
   - interactive
   - silent
@@ -15,20 +14,19 @@ InstallModes:
 InstallerSwitches:
   Silent: /VERYSILENT
   SilentWithProgress: /SILENT
-  InstallLocation: /DIR="<INSTALLPATH>"
+  InstallLocation: --install-dir "<INSTALLPATH>"
 UpgradeBehavior: install
-Commands:
-  - lf
-FileExtensions:
-  - lfc
+Dependencies:
+  PackageDependencies:
+    - PackageIdentifier: Microsoft.DotNet.DesktopRuntime.10
 AppsAndFeaturesEntries:
-  - DisplayName: LogicFlow
-    DisplayVersion: 1.0.0
+  - DisplayName: DelgadoLogic OmniHub
+    DisplayVersion: 1.1.0
     Publisher: Delgado Creative Enterprises LLC d/b/a DelgadoLogic
-ReleaseDate: 2026-12-09
+ReleaseDate: 2026-12-25
 Installers:
   - Architecture: x64
-    InstallerUrl: https://delgadologic.tech/downloads/LogicFlowSetup.exe
-    InstallerSha256: F90B9B449DF8699E0CFE0EE06A5B2BD40B33A3304D68E888FDC7E22DD4DEB1DF
+    InstallerUrl: https://delgadologic.tech/downloads/OmniHubSetup.exe
+    InstallerSha256: 1A8A19AAC956FF03C2CCD42C448773A43847360EEA2E4C41CC5E35A8867B9E28
 ManifestType: installer
 ManifestVersion: 1.12.0

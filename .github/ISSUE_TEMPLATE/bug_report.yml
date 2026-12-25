@@ -11,20 +11,21 @@ body:
         - OmniHub
         - LogicFlow
         - Aeon Browser
+        - "@delgadologic/aeon-mcp"
     validations:
       required: true
   - type: input
     id: version
     attributes:
       label: Version
-      placeholder: e.g. v1.0.0 / v0.23.0
+      placeholder: e.g. v1.1.0 / v0.25.0
     validations:
       required: true
   - type: input
     id: os
     attributes:
-      label: Windows Version & Build
-      placeholder: e.g. Windows 11 24H2 (x64)
+      label: Windows Version, Build & Architecture
+      placeholder: e.g. Windows 11 25H2 (x64 or ARM64)
     validations:
       required: true
   - type: textarea

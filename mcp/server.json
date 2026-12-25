@@ -1,10 +1,10 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.DelgadoLogic/delgadologic-suite",
-  "title": "DelgadoLogic Unified MCP Suite",
-  "description": "Unified 55-tool local MCP hub for Aeon Browser, OmniHub RAG, Sentinel Verify, and Game-Sync.",
-  "version": "0.23.0",
-  "websiteUrl": "https://browseaeon.com",
+  "title": "DelgadoLogic Unified 57-Tool Local MCP Suite",
+  "description": "Unified 57-tool local MCP hub: Aeon Browser (Split-View, Workspaces, 4-layer prompt-guard), OmniHub RAG, Sentinel Verify, and LogicFlow diagnostics.",
+  "version": "0.25.0",
+  "websiteUrl": "https://docs.delgadologic.tech/mcp-hub.html",
   "icons": [
     {
       "src": "https://browseaeon.com/aeon_256.png",
@@ -23,7 +23,7 @@
       "registryType": "npm",
       "registryBaseUrl": "https://registry.npmjs.org",
       "identifier": "@delgadologic/aeon-mcp",
-      "version": "0.23.0",
+      "version": "0.25.0",
       "runtimeHint": "npx",
       "transport": {
         "type": "stdio"
@@ -33,15 +33,24 @@
   "_meta": {
     "io.modelcontextprotocol.registry/publisher-provided": {
       "publisher": "Delgado Creative Enterprises LLC d/b/a DelgadoLogic",
+      "address": "6218 Georgia Avenue NW, Ste 1 - 698, Washington, DC 20011-5125",
+      "governingLaw": "District of Columbia",
       "suite": "delgadologic-suite",
-      "toolCount": 55,
+      "toolCount": 57,
       "entrypoint": "dist/index.js",
       "minimumAge": "18+",
+      "securityFeatures": [
+        "4-layer-prompt-guard-dom-firewall",
+        "csprng-nonced-untrusted-web-content-fences",
+        "url-guard-ipv4-ipv6-imds-dns-rebinding-ssrf-blocklist",
+        "split-view-privileged-route-isolation",
+        "injection-gate-human-approval"
+      ],
       "windowsOdr": {
         "cli": "odr.exe",
         "manifestVersion": "1.0",
         "serverId": "io.github.DelgadoLogic.delgadologic-suite",
-        "platforms": ["win32-x64"],
+        "platforms": ["win32-x64", "win32-arm64"],
         "mcp_config": {
           "command": "node",
           "args": ["dist/index.js"]

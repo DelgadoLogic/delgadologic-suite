@@ -1,16 +1,16 @@
 # Third-Party Open-Source Software & Font Notices
 
-**Document Version**: 1.1.0  
-**Effective Date / Last Updated**: December 20, 2026  
+**Document Version**: 1.2.0  
+**Effective Date / Last Updated**: December 25, 2026  
 **Entity**: Delgado Creative Enterprises LLC d/b/a DelgadoLogic  
 **Postal Address**: 6218 Georgia Avenue NW, Ste 1 - 698, Washington, DC 20011-5125, USA  
-**Applies To**: OmniHub v1.0 (`OmniHub.exe`), LogicFlow v1.0 Desktop Suite (`LogicFlow.exe`, `lf.exe`, `LogicFlowAgent.exe`), Aeon Browser v0.23.0 (`Aeon.exe`, `aeon_router.dll`, `aeon_ai.dll`), Website (`https://delgadologic.tech`, `https://browseaeon.com`), and Cloud Infrastructure
+**Applies To**: OmniHub v1.1.0 (`OmniHub.exe` x64 & ARM64), LogicFlow v1.1.0 Desktop Suite (`LogicFlow.exe`, `lf.exe`, `LogicFlowAgent.exe` x64 & ARM64), Aeon Browser v0.25.0 (`Aeon.exe`, `aeon_router.dll`, `aeon_ai.dll` x64 & ARM64), `@delgadologic/aeon-mcp` v0.25.0, Website (`https://delgadologic.tech`, `https://browseaeon.com`, `https://docs.delgadologic.tech`, `https://audit.delgadologic.tech`), and Cloud Infrastructure
 
 ---
 
 ## 1. Overview
 
-The DelgadoLogic product suite (OmniHub v1.0, LogicFlow v1.0, and Aeon Browser v0.23.0) is developed by **Delgado Creative Enterprises LLC d/b/a DelgadoLogic** and incorporates open-source libraries, runtime components, standalone pluggable transport binaries, filter rule lists, and redistributable fonts made available by their respective authors under open-source licenses (`MIT`, `Apache-2.0`, `BSD-2-Clause`, `BSD-3-Clause`, `ISC`, `MIT-0`, `Public Domain`, `SIL Open Font License 1.1`, `CC BY 4.0`, and standalone unmodified child-process transport/filter data licenses noted in Section 2.2).
+The DelgadoLogic product suite (OmniHub v1.1.0, LogicFlow v1.1.0, and Aeon Browser v0.25.0 across `win-x64` and `win-arm64`) is developed by **Delgado Creative Enterprises LLC d/b/a DelgadoLogic** and incorporates open-source libraries, runtime components, standalone pluggable transport binaries, filter rule lists, and redistributable fonts made available by their respective authors under open-source licenses (`MIT`, `Apache-2.0`, `BSD-2-Clause`, `BSD-3-Clause`, `ISC`, `MIT-0`, `Public Domain`, `SIL Open Font License 1.1`, `CC BY 4.0`, and standalone unmodified child-process transport/filter data licenses noted in Section 2.2).
 
 This document provides the copyright notices, license attributions, and full license texts required by those components.
 
@@ -47,9 +47,9 @@ Nothing below is bundled inside `LogicFlowSetup.exe` or downloaded automatically
 > **Note on Internal Test Frameworks**:
 > - Test-only frameworks (`xunit` `2.5.3` [Apache-2.0], `xunit.runner.visualstudio` `2.5.3` [Apache-2.0], `Moq` `4.20.72` [BSD-3-Clause], `coverlet.collector` `6.0.0` [MIT], and `Microsoft.NET.Test.Sdk` `17.8.0` [MIT]) are used solely during internal automated builds (`LogicFlow.Tests`) and are not distributed to end users.
 
-### 2.2 Aeon Browser v0.23.0 Open-Source Runtime, Pluggable Transports & Filter Lists
+### 2.2 Aeon Browser v0.25.0 (`x64` & `ARM64`) Open-Source Runtime, Pluggable Transports & Filter Lists
 
-The following native C++/Rust libraries, standalone child-process transport executables, MCP packages, and ad/tracker filter rule lists are distributed with or referenced by Aeon Browser v0.23.0 (`AeonSetup.exe`):
+The following native C++/Rust libraries, standalone child-process transport executables (`x64` and `arm64`), MCP packages (`@delgadologic/aeon-mcp` v0.25.0, 57 tools), and ad/tracker filter rule lists are distributed with or referenced by Aeon Browser v0.25.0 (`AeonSetup.exe` / `DelgadoLogic.AeonBrowser_0.25.0.0_{x64,arm64}.msix`):
 
 | Component / Artifact | Version | Module / Boundary | License | Copyright / Author | Upstream URL |
 | :--- | :--- | :--- | :--- | :--- | :--- |
