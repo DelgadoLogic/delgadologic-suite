@@ -14,9 +14,9 @@
 
 | Product | Supported Versions | Target Platform & Architectures | Security Updates |
 | :--- | :--- | :--- | :--- |
-| **OmniHub** | `v1.1.x` (`v1.0.x` supported) | Windows 10 (1607+) / Windows 11 (`win-x64` & `win-arm64`) | Active |
-| **LogicFlow** | `v1.1.x` (`v1.0.x` supported) | Windows 10 (1607+) / Windows 11 (`win-x64` & `win-arm64`) | Active |
-| **Aeon Browser & `aeon-mcp`** | `v0.25.x` *(Developer Preview)* | Windows 10 (1607+) / Windows 11 (`win-x64` & `win-arm64`) | Active |
+| **OmniHub** | `v1.2.x` (`v1.1.x` & `v1.0.x` supported) | Windows 10 (1607+) / Windows 11 (`win-x64` & `win-arm64`) | Active |
+| **LogicFlow** | `v1.2.x` (`v1.1.x` & `v1.0.x` supported) | Windows 10 (1607+) / Windows 11 (`win-x64` & `win-arm64`) | Active |
+| **Aeon Browser & `aeon-mcp`** | `v0.26.x` *(Developer Preview)* | Windows 10 (1607+) / Windows 11 (`win-x64` & `win-arm64`) | Active |
 
 ---
 
@@ -32,7 +32,7 @@ Please report security findings privately through either channel:
 ### What to Include
 - Affected product, version, architecture (`x64` / `arm64`), installer SHA-256, or web endpoint (`delgadologic.tech` / `api.delgadologic.tech` / `audit.delgadologic.tech` / `docs.delgadologic.tech` / `browseaeon.com`)
 - Minimal reproduction steps or proof-of-concept (scrubbed of personal credentials)
-- Estimated security or privacy impact (e.g., RCE, privilege escalation, Ed25519/SHA-256 verification bypass, named-pipe/shell-verb argument bypass, `.lfc` zip-slip/reparse escape, or WebMCP `prompt-guard` / Split-View isolation escape)
+- Estimated security or privacy impact (e.g., RCE, privilege escalation, Ed25519/SHA-256 verification bypass, named-pipe/shell-verb argument bypass, dry-run/archive reparse escape, or WebMCP `prompt-guard` / `url-guard` / Split-View isolation escape)
 
 ### Response Targets & Safe Harbor
 - **Initial Acknowledgement**: Within **48 business hours** (Mon–Fri, 9:00 AM – 5:00 PM EST)

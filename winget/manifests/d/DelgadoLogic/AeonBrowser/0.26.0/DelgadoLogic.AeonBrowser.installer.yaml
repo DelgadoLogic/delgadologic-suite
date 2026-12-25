@@ -1,7 +1,7 @@
 # yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.12.0.schema.json
 
-PackageIdentifier: DelgadoLogic.OmniHub
-PackageVersion: 1.1.0
+PackageIdentifier: DelgadoLogic.AeonBrowser
+PackageVersion: 0.26.0
 Platform:
   - Windows.Desktop
 MinimumOSVersion: 10.0.14393.0
@@ -16,17 +16,25 @@ InstallerSwitches:
   SilentWithProgress: /SILENT
   InstallLocation: --install-dir "<INSTALLPATH>"
 UpgradeBehavior: install
-Dependencies:
-  PackageDependencies:
-    - PackageIdentifier: Microsoft.DotNet.DesktopRuntime.10
+Protocols:
+  - aeon
+FileExtensions:
+  - htm
+  - html
+  - pdf
+  - svg
+  - webp
 AppsAndFeaturesEntries:
-  - DisplayName: DelgadoLogic OmniHub
-    DisplayVersion: 1.1.0
+  - DisplayName: Aeon Browser
+    DisplayVersion: 0.26.0
     Publisher: Delgado Creative Enterprises LLC d/b/a DelgadoLogic
 ReleaseDate: 2026-12-25
 Installers:
   - Architecture: x64
-    InstallerUrl: https://delgadologic.tech/downloads/OmniHubSetup.exe
-    InstallerSha256: 1A8A19AAC956FF03C2CCD42C448773A43847360EEA2E4C41CC5E35A8867B9E28
+    InstallerUrl: https://delgadologic.tech/downloads/AeonSetup.exe
+    InstallerSha256: C4A995265ED559E5654ADFEA24425B58F2EA0FC2E06E04D14E24BDD70B9EC547
+  - Architecture: arm64
+    InstallerUrl: https://delgadologic.tech/downloads/AeonSetup_arm64.exe
+    InstallerSha256: FBD0E3B5EFAE1C8A1F79D9AA41851AA3AA98F39C606125357C396CC011A490BD
 ManifestType: installer
 ManifestVersion: 1.12.0

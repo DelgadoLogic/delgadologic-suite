@@ -1,7 +1,7 @@
 # yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.12.0.schema.json
 
 PackageIdentifier: DelgadoLogic.LogicFlow
-PackageVersion: 1.1.0
+PackageVersion: 1.2.0
 Platform:
   - Windows.Desktop
 MinimumOSVersion: 10.0.14393.0
@@ -23,15 +23,15 @@ FileExtensions:
   - lfc
 AppsAndFeaturesEntries:
   - DisplayName: LogicFlow
-    DisplayVersion: 1.1.0
+    DisplayVersion: 1.2.0
     Publisher: Delgado Creative Enterprises LLC d/b/a DelgadoLogic
 ReleaseDate: 2026-12-25
 Installers:
   - Architecture: x64
     InstallerUrl: https://delgadologic.tech/downloads/LogicFlowSetup.exe
-    InstallerSha256: 552647711A0FD71F1C19EA18095BFD2BCEA8A4DE55AE885FB7B5FBFCCFE3D941
+    InstallerSha256: B38F20C9D2D118B07526BBF3B3BA2FB091839A00FE279F9D0C758A4BE448A8C3
   - Architecture: arm64
     InstallerUrl: https://delgadologic.tech/downloads/LogicFlowSetup_arm64.exe
-    InstallerSha256: F397AAE6C70A9922AF9F42117126FE6E82714B3B8E6E1BB44E7EABE5E77D21A0
+    InstallerSha256: 794050CFDE6685844EF8595A64682B158A032F9AA1407C427C45BAF3F344AC32
 ManifestType: installer
 ManifestVersion: 1.12.0
