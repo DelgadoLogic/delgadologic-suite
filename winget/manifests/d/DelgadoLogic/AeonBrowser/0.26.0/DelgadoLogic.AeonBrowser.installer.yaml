@@ -32,9 +32,9 @@ ReleaseDate: 2026-12-25
 Installers:
   - Architecture: x64
     InstallerUrl: https://delgadologic.tech/downloads/AeonSetup.exe
-    InstallerSha256: C4A995265ED559E5654ADFEA24425B58F2EA0FC2E06E04D14E24BDD70B9EC547
+    InstallerSha256: C1CB2FD6A2EF69C0C68227C03F8A0CE6F7F933758C4FDD83F82DA9E72DC16464
   - Architecture: arm64
     InstallerUrl: https://delgadologic.tech/downloads/AeonSetup_arm64.exe
-    InstallerSha256: FBD0E3B5EFAE1C8A1F79D9AA41851AA3AA98F39C606125357C396CC011A490BD
+    InstallerSha256: 3BB4F56FF4416408D94801FAACEA237EBA3F18FDCB2C7CA744C75D01735725A9
 ManifestType: installer
 ManifestVersion: 1.12.0

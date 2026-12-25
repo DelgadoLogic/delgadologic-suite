@@ -13,10 +13,10 @@ PackageUrl: https://delgadologic.tech/omnihub
 License: Proprietary
 LicenseUrl: https://delgadologic.tech/legal/terms
 Copyright: Copyright (c) 2026 Delgado Creative Enterprises LLC d/b/a DelgadoLogic
-ShortDescription: Unified .NET 10 LTS command center for LogicFlow & Aeon with 1-click AI & Gaming Focus Boost, Ctrl+Alt+Space HUD, zero-UAC Explorer verbs, and 60-tool MCP hub.
+ShortDescription: Unified .NET 10 LTS command center for LogicFlow & Aeon with Multi-GPU Vulkan VRAM Pooling, 1-click Focus Boost, Ctrl+Alt+Space HUD, Explorer verbs, and 60-tool MCP hub.
 Description: |-
   DelgadoLogic OmniHub v1.2.0 ($0.00 forever) is the unified .NET 10 LTS Windows desktop command center for the DelgadoLogic ecosystem.
-  Features a 1-click cross-suite AI & Gaming Focus Boost orchestrator (suite.focus_boost) sleeping inactive Aeon tabs, trimming LogicFlow RAM, and verifying local OmniBroker GGUF readiness with 3s fault isolation; a frameless Ctrl+Alt+Space Quick-Launcher HUD (Win11 DWMWCP_ROUND); opt-in zero-UAC HKCU Windows Explorer right-click menu verbs (Sentinel Audit, Pack .lfc, Aeon Summarize); hardware-aware Gemma 4 and Qwen3-4B GGUF model vault with NTFS hard-link deduplication; a 1-click Unified Local MCP Hub (60 tools); HyperStore .lfc snapshots; and fail-closed Ed25519 + SHA-256 update verification with zero telemetry by default.
+  Features cross-vendor Multi-GPU Vulkan Layer-Split VRAM Pooling via DXGI enumeration with AdapterLuid deduplication, model-fit badges, and read-only HAGS/ReBAR tuning tips; a 1-click cross-suite AI & Gaming Focus Boost orchestrator (suite.focus_boost) sleeping inactive Aeon tabs, trimming LogicFlow RAM, and verifying local OmniBroker GGUF readiness with 3s fault isolation; a frameless Ctrl+Alt+Space Quick-Launcher HUD (Win11 DWMWCP_ROUND); opt-in zero-UAC HKCU Windows Explorer right-click menu verbs (Sentinel Audit, Pack .lfc, Aeon Summarize); hardware-aware Gemma 4 and Qwen3-4B GGUF model vault with NTFS hard-link deduplication; a 1-click Unified Local MCP Hub (60 tools); HyperStore .lfc snapshots; and fail-closed Ed25519 + SHA-256 update verification with zero telemetry by default.
 Moniker: omnihub
 Tags:
   - ai

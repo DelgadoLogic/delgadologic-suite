@@ -30,24 +30,24 @@ All packages target **Windows 10 (version 1607 / build 14393+) and Windows 11 (`
 
 | Product & Version | Arch | Artifact | Exact Bytes | SHA-256 Checksum | Direct Download / WinGet |
 | :--- | :---: | :--- | ---: | :--- | :--- |
-| **OmniHub `v1.2.0`** (`$0.00` Forever) | `x64` | `OmniHubSetup.exe` | `10,587,648` | `6AFFB697DAF08E1A79EFC2555E35DF24E8E7245CA310CD75DD561BDE6C8F0AD1` | [`OmniHubSetup.exe`](https://delgadologic.tech/downloads/OmniHubSetup.exe)<br>`winget install DelgadoLogic.OmniHub` |
-| **OmniHub `v1.2.0`** (`$0.00` Forever) | `arm64` | `OmniHub_Portable_v1.2.0_win-arm64.zip` | `6,849,340` | `56F377FBF25FF431357D54B7AC4607E2F11EA7BA2AD41274CAD86C6F9B1CD310` | [Downloads Portal](https://delgadologic.tech/download) |
-| **LogicFlow `v1.2.0`** (Free `$0` / Pro `$14.99` Launch / Team-10 `$79` Launch / Tech USB `$149/yr`) | `x64` | `LogicFlowSetup.exe` | `185,033,216` | `B38F20C9D2D118B07526BBF3B3BA2FB091839A00FE279F9D0C758A4BE448A8C3` | [`LogicFlowSetup.exe`](https://delgadologic.tech/downloads/LogicFlowSetup.exe)<br>`winget install DelgadoLogic.LogicFlow` |
-| **LogicFlow `v1.2.0`** | `arm64` | `LogicFlowSetup_arm64.exe` | `177,101,824` | `794050CFDE6685844EF8595A64682B158A032F9AA1407C427C45BAF3F344AC32` | [`LogicFlowSetup_arm64.exe`](https://delgadologic.tech/downloads/LogicFlowSetup_arm64.exe) |
-| **Aeon Browser `v0.26.0`** (`$0.00` Forever + `Aeon Pro` Waitlist) | `x64` | `AeonSetup.exe` | `34,464,256` | `C4A995265ED559E5654ADFEA24425B58F2EA0FC2E06E04D14E24BDD70B9EC547` | [`AeonSetup.exe`](https://delgadologic.tech/downloads/AeonSetup.exe)<br>`winget install DelgadoLogic.AeonBrowser` |
-| **Aeon Browser `v0.26.0`** *(Native `0xAA64`)* | `arm64` | `AeonSetup_arm64.exe` | `33,712,128` | `FBD0E3B5EFAE1C8A1F79D9AA41851AA3AA98F39C606125357C396CC011A490BD` | [`AeonSetup_arm64.exe`](https://delgadologic.tech/downloads/AeonSetup_arm64.exe) |
-| **Aeon Browser `v0.26.0`** *(Native `0xAA64`)* | `arm64` | `AeonBrowser_Portable_v0.26.0_win-arm64.zip` | `30,271,999` | `AA19E8A4CA5D7A60A17766414982D4810246A3079308DA6ECAE6E60BCE449BAA` | [Downloads Portal](https://delgadologic.tech/download) |
+| **OmniHub `v1.2.0`** (`$0.00` Forever) | `x64` | `OmniHubSetup.exe` | `10,596,352` | `9A84B3D0D5B59EDB73AA7447814670E7332017562F4D3C0AC68BD5C73112A40E` | [`OmniHubSetup.exe`](https://delgadologic.tech/downloads/OmniHubSetup.exe)<br>`winget install DelgadoLogic.OmniHub` |
+| **OmniHub `v1.2.0`** (`$0.00` Forever) | `arm64` | `OmniHub_Portable_v1.2.0_win-arm64.zip` | `6,865,179` | `92B2D7DE787DCE3DD04B640FBABFAF7FDE2E7BBA72EEDED0DD0F9A79CA260A60` | [Downloads Portal](https://delgadologic.tech/download) |
+| **LogicFlow `v1.2.0`** (Free `$0` / Pro `$14.99` Launch / Team-10 `$79` Launch / Tech USB `$149/yr`) | `x64` | `LogicFlowSetup.exe` | `185,077,760` | `F78A8D425EF5E7DED4BE752CC4AB04D0DC3EFB286655BF997AA9E9382C6772BA` | [`LogicFlowSetup.exe`](https://delgadologic.tech/downloads/LogicFlowSetup.exe)<br>`winget install DelgadoLogic.LogicFlow` |
+| **LogicFlow `v1.2.0`** | `arm64` | `LogicFlowSetup_arm64.exe` | `177,152,000` | `5E0E7ABA91EC0319C6C4215CCCFF354A2898A77B7A13353318322944917563F2` | [`LogicFlowSetup_arm64.exe`](https://delgadologic.tech/downloads/LogicFlowSetup_arm64.exe) |
+| **Aeon Browser `v0.26.0`** (`$0.00` Forever + `Aeon Pro` Waitlist) | `x64` | `AeonSetup.exe` | `34,461,696` | `C1CB2FD6A2EF69C0C68227C03F8A0CE6F7F933758C4FDD83F82DA9E72DC16464` | [`AeonSetup.exe`](https://delgadologic.tech/downloads/AeonSetup.exe)<br>`winget install DelgadoLogic.AeonBrowser` |
+| **Aeon Browser `v0.26.0`** *(Native `0xAA64`)* | `arm64` | `AeonSetup_arm64.exe` | `33,719,296` | `3BB4F56FF4416408D94801FAACEA237EBA3F18FDCB2C7CA744C75D01735725A9` | [`AeonSetup_arm64.exe`](https://delgadologic.tech/downloads/AeonSetup_arm64.exe) |
+| **Aeon Browser `v0.26.0`** *(Native `0xAA64`)* | `arm64` | `AeonBrowser_Portable_v0.26.0_win-arm64.zip` | `30,276,031` | `91789DA9FD64F4C747A6DD221587DA696770EA89A9F77E6D26911AAB055E8DA7` | [Downloads Portal](https://delgadologic.tech/download) |
 
 ### Official Dual-Architecture `.msix` Packages (`x64` & `ARM64`)
 
 | MSIX Package | Arch | Exact Bytes | SHA-256 Checksum |
 | :--- | :---: | ---: | :--- |
-| `DelgadoLogic.OmniHub_1.2.0.0_x64.msix` | `x64` | `6,835,127` | `E0A62F7F9DB97AD15ADD10EC27CADB95BBB858A65284468F0E4B2B133134ECDD` |
-| `DelgadoLogic.OmniHub_1.2.0.0_arm64.msix` | `arm64` | `6,822,979` | `402C457ECF970A4949B61AF036BDC63BD42AC139864D699822EE96441A89690A` |
-| `DelgadoLogic.LogicFlow_1.2.0.0_x64.msix` | `x64` | `171,737,666` | `B46411941BE4680826337BAC0520BDE167F7B668FB5AFE406DA0C9874CC792D8` |
-| `DelgadoLogic.LogicFlow_1.2.0.0_arm64.msix` | `arm64` | `164,285,055` | `66999072440483CB7FBC3D0BF054DAF7C94EEE330773246CD5ADD38EA55A083F` |
-| `DelgadoLogic.AeonBrowser_0.26.0.0_x64.msix` | `x64` | `31,992,492` | `EAE8632FC2AD9FF202294428C1CBE1EB019B42E07E6A9C5BF1D51EE0F25C7132` |
-| `DelgadoLogic.AeonBrowser_0.26.0.0_arm64.msix` | `arm64` | `30,714,204` | `E4527C967A99D9FFC77FE1AC3D40A8663178D25010CDE6E884081506F57321E9` |
+| `DelgadoLogic.OmniHub_1.2.0.0_x64.msix` | `x64` | `6,848,594` | `EAF306F05FEF7C3D1C72364B2D4A334337B20F622CE47F02D3FB00BCA8284952` |
+| `DelgadoLogic.OmniHub_1.2.0.0_arm64.msix` | `arm64` | `6,836,435` | `2CDD8263745D9046DD4B486AF03606B6CAC0039717A882E84E85EF24C5CB581B` |
+| `DelgadoLogic.LogicFlow_1.2.0.0_x64.msix` | `x64` | `171,802,916` | `856289079446218EB9D45D027F353491E7C690D043765E288EDEBA301ADB9F97` |
+| `DelgadoLogic.LogicFlow_1.2.0.0_arm64.msix` | `arm64` | `164,298,291` | `F39EC9AF61A89EE97459826534F68956B0195C18D5AFE6B554F481FAAD7875F1` |
+| `DelgadoLogic.AeonBrowser_0.26.0.0_x64.msix` | `x64` | `31,997,360` | `22A23EB07C66B7CCE0AD053B91541786872AD879856986F887348F72AD403261` |
+| `DelgadoLogic.AeonBrowser_0.26.0.0_arm64.msix` | `arm64` | `30,719,112` | `4C28DFD60EB3EF3919D8F4675BFABD1EF1AFE0C7BA948D8497E8F84E6936BCE9` |
 
 ### Verify Any Downloaded Binary Zero-Upload in Browser or PowerShell
 
@@ -90,12 +90,13 @@ MCowBQYDK2VwAyEAsQs7iceNCUlZJ//6MFSRgOBZhruwZ9FkeGjumO2qDXw=
 ## 3. Product Ecosystem Overview
 
 ### OmniHub (`v1.2.0` · .NET 10.0 LTS `x64` + `ARM64` · `$0.00` Forever)
+- **Cross-Vendor Multi-GPU Vulkan Layer-Split VRAM Pooler (`MultiGpuVulkanPlanner`)**: Enumerates all physical hardware GPUs (`NVIDIA`, `AMD`, `Intel`, `Qualcomm`) via Win32 DXGI and launches MIT user-mode `ggml-vulkan` in pipeline-parallel layer-split mode (`--device Vulkan0,Vulkan1 --split-mode layer --tensor-split <weights> -ngl 99`)—pooling VRAM across mixed-vendor GPUs on Windows 11 with zero kernel drivers and live *"Fits in Pooled VRAM / System RAM"* badges in `AI Model Vault`.
 - **1-Click Cross-Suite `"AI & Gaming Focus Boost"` (`SuiteFocusBoostService` / `suite.focus_boost`)**: Bounded 3s fault-isolated RAM reclamation coordinating `GlobalMemoryStatusEx`, Aeon Browser `v0.26.0` `ui.memory_saver` background WebView2 tab hibernation, LogicFlow `v1.2.0` working-set trimming, and `OmniBroker` (`127.0.0.1:38145`) GGUF readiness—pinned `#1` in `Ctrl+Alt+Space` HUD and on `MainWindow`.
 - **Global `Ctrl+Alt+Space` Quick-Launcher HUD & Zero-UAC `HKCU\Software\Classes` Explorer Verbs**: Frameless `#060A14` HUD (`DWMWCP_ROUND`) + per-user right-click verbs (*"Deep-Audit with LogicFlow Sentinel"*, *"Pack Folder to HyperStore .lfc Archive"*, *"Summarize in Aeon Local AI"*) with canonical path/ADS/reparse-point safety and 1-click clean removal (`--unregister-shell`).
 - **64 KiB Named-Pipe Control Plane, Shared GGUF Vault & 60-Tool MCP Hub**: Zero-copy NTFS `CreateHardLinkW` GGUF deduplication (`Gemma 4`, `Qwen3-4B`, `bge-small-en-v1.5`) and 1-click MCP configuration for Claude Desktop, Cursor, Windsurf, VS Code, Antigravity, and Windows 11 `odr.exe`.
 
 ### LogicFlow (`v1.2.0` · .NET 10.0 LTS `x64` + `ARM64` · `$0` Free / `$14.99` Launch Pro / `$79` Launch Team-10 / `$149/yr` Technician USB)
-- **LogicFlow Free (`$0` Forever, 0 telemetry)**: Unlocks all interactive personal maintenance — **Deterministic Zero-Delete Cleanup Dry-Run & Byte-Preview** (`CleanupDryRunEngine` / `lf clean --dry-run --json` with NTFS junction immunity & hard credential exclusions), Junk Cleaner, Memory Optimizer, `/boost` Turbo Mode, Windows 11 24H2/25H2 Recall & Click-to-Do GPO Guard, 16-rule Defender ASR Hardener, Registry Surgeon (`.reg` rollback), DirectStorage-safe (`dstorage.dll`) NTFS WOF `XPRESS16K` Game Vault, and **HyperStore `.lfc` Visual Archive Browser, Snapshot Diff & Single-File Extractor**.
+- **LogicFlow Free (`$0` Forever, 0 telemetry)**: Unlocks all interactive personal maintenance — **Native Multi-GPU Topology, Resizable BAR (`ReBAR`) & Local AI Readiness Auditor** (`GpuTopologyAuditor` / `lf sys gpu --json`), **Deterministic Zero-Delete Cleanup Dry-Run & Byte-Preview** (`CleanupDryRunEngine` / `lf clean --dry-run --json` with NTFS junction immunity & hard credential exclusions), Junk Cleaner, Memory Optimizer, `/boost` Turbo Mode, Windows 11 24H2/25H2 Recall & Click-to-Do GPO Guard, 16-rule Defender ASR Hardener, Registry Surgeon (`.reg` rollback), DirectStorage-safe (`dstorage.dll`) NTFS WOF `XPRESS16K` Game Vault, and **HyperStore `.lfc` Visual Archive Browser, Snapshot Diff & Single-File Extractor**.
 - **LogicFlow Pro (`$14.99` 60-day launch promo / `$24.99` regular one-time · 3 Personal Household PCs, `+$9.99` 5-PC Power bump · 60-day refund)**: Adds 24/7 autonomous `LogicFlowAgent` maintenance/WOF decay compaction and full-batch `Lazarus` NTFS `$MFT` + raw physical sector carving.
 - **LogicFlow Business 10-Pack (`LF-TEAM10`, `$79` launch / `$99` regular one-time)**: Covers 10 internal commercial workstations with headless `lf.exe --json` automation (`<250ms` `lf status --json` & dry-run audit manifests), Multi-PC Fleet Executive HTML Reports, and Group Policy `TelemetryDisabled=1`.
 - **LogicFlow Technician / MSP Portable (`LF-TECH`, `$149/yr`)**: Roaming `--portable-tech` USB diagnostics & Lazarus recovery across **unlimited client repair PCs** via **72-hour ephemeral non-HWID-consuming tokens** (`--tech-cleanup`), single-PC HTML/Print Client Service Certificates, and **Multi-PC Fleet Executive HTML Reports** (`lf report --fleet-dir` across `2..500` machines · [MSP ROI Calculator](https://delgadologic.tech/technician)).

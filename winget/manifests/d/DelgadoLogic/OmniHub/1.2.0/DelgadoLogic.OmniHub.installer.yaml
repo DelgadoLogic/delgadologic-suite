@@ -27,6 +27,6 @@ ReleaseDate: 2026-12-25
 Installers:
   - Architecture: x64
     InstallerUrl: https://delgadologic.tech/downloads/OmniHubSetup.exe
-    InstallerSha256: 6AFFB697DAF08E1A79EFC2555E35DF24E8E7245CA310CD75DD561BDE6C8F0AD1
+    InstallerSha256: 9A84B3D0D5B59EDB73AA7447814670E7332017562F4D3C0AC68BD5C73112A40E
 ManifestType: installer
 ManifestVersion: 1.12.0

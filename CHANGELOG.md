@@ -7,29 +7,31 @@ All notable public release changes across **OmniHub**, **LogicFlow**, **Aeon Bro
 ## Aeon Browser `v0.26.0` & `@delgadologic/aeon-mcp v0.26.0` (`60` Tools · `x64` + `ARM64`) — Developer Preview (2026-12-25)
 
 - **Installers & Packages**:
-  - `AeonSetup.exe` (`x64` · `34,464,256` bytes · SHA-256 `C4A995265ED559E5654ADFEA24425B58F2EA0FC2E06E04D14E24BDD70B9EC547`)
-  - `AeonSetup_arm64.exe` (`arm64` `0xAA64` · `33,712,128` bytes · SHA-256 `FBD0E3B5EFAE1C8A1F79D9AA41851AA3AA98F39C606125357C396CC011A490BD`)
-  - `DelgadoLogic.AeonBrowser_0.26.0.0_x64.msix` (`31,992,492` bytes · SHA-256 `EAE8632FC2AD9FF202294428C1CBE1EB019B42E07E6A9C5BF1D51EE0F25C7132`)
-  - `DelgadoLogic.AeonBrowser_0.26.0.0_arm64.msix` (`30,714,204` bytes · SHA-256 `E4527C967A99D9FFC77FE1AC3D40A8663178D25010CDE6E884081506F57321E9`)
-  - `AeonBrowser_Portable_v0.26.0_win-arm64.zip` (`30,271,999` bytes · SHA-256 `AA19E8A4CA5D7A60A17766414982D4810246A3079308DA6ECAE6E60BCE449BAA`)
+  - `AeonSetup.exe` (`x64` · `34,461,696` bytes · SHA-256 `C1CB2FD6A2EF69C0C68227C03F8A0CE6F7F933758C4FDD83F82DA9E72DC16464`)
+  - `AeonSetup_arm64.exe` (`arm64` `0xAA64` · `33,719,296` bytes · SHA-256 `3BB4F56FF4416408D94801FAACEA237EBA3F18FDCB2C7CA744C75D01735725A9`)
+  - `DelgadoLogic.AeonBrowser_0.26.0.0_x64.msix` (`31,997,360` bytes · SHA-256 `22A23EB07C66B7CCE0AD053B91541786872AD879856986F887348F72AD403261`)
+  - `DelgadoLogic.AeonBrowser_0.26.0.0_arm64.msix` (`30,719,112` bytes · SHA-256 `4C28DFD60EB3EF3919D8F4675BFABD1EF1AFE0C7BA948D8497E8F84E6936BCE9`)
+  - `AeonBrowser_Portable_v0.26.0_win-arm64.zip` (`30,276,031` bytes · SHA-256 `91789DA9FD64F4C747A6DD221587DA696770EA89A9F77E6D26911AAB055E8DA7`)
 
 - **Instant Background Tab Memory Hibernation (`Ctrl+Shift+M` + `AppMenu` + `ui.memory_saver` Named-Pipe Bridge)**:
   - Suspends non-active, non-visible Split-View background WebView2 tabs (`ICoreWebView2_3::TrySuspend` + instant restore-URL/title bookmarking), renders anti-aliased GDI+ sleeping indicator badges (`Segoe Fluent Icons`, `SmoothingModeHighQuality` + `PixelOffsetModeHalf`), and auto-wakes tabs on focus while exposing `ui.memory_saver` on `\\.\pipe\aeon-agent` for OmniHub `v1.2.0` Focus Boost.
 - **Upgraded `Ctrl+K` Obsidian Command Palette**:
   - Anti-aliased command overlay supporting instant fuzzy tab jump, Workspace Tab Group switching (`Work` / `Research` / `Sovereign`), `Split View (Ctrl+Shift+S)`, `Reader Mode + Local AI TL;DR (Alt+R)`, and `Hibernate Background Tabs — Free RAM for Local AI (Ctrl+Shift+M)`.
 - **60-Tool Unified MCP Server (`@delgadologic/aeon-mcp v0.26.0`)**:
-  - Added `aeon_extract_structured` (zero-interpolation parameterized CDP `cdpCallFunction` extraction of headings, 2D tables, safe links, JSON-LD, meta, and code blocks sanitized via 4-layer `prompt-guard` + active cryptographic nonce), `aeon_compare_panes` (dual-pane Split-View diffing), and `aeon_session_playbook` (portable zero-credential JSON workspace export/import/validate enforcing `<= 64` tabs, `<= 256 KiB` cap, prototype-pollution key rejection, and atomic pre-dispatch `assertAllowedNavigationUrl` SSRF validation).
+  - Added `aeon_extract_structured` (zero-interpolation parameterized CDP `cdpCallFunction` extraction of headings, 2D tables, safe links, JSON-LD, meta, and code blocks sanitized via 4-layer `prompt-guard` + active cryptographic nonce), `aeon_compare_panes` (dual-pane Split-View diffing), and `aeon_session_playbook` (portable zero-credential JSON workspace export/import/validate enforcing `<= 64` tabs, `<= 256 KiB` cap, prototype-pollution key rejection, and atomic pre-dispatch `assertAllowedNavigationUrl` SSRF validation), plus Multi-GPU `gpuTopology` forwarding in `aeon_omnibroker_status` (`60` unique tools, `0` redundant tools).
 
 ---
 
 ## OmniHub `v1.2.0` (`x64` + `ARM64`) — Stable (2026-12-25)
 
 - **Installers & Packages**:
-  - `OmniHubSetup.exe` (`x64` · `10,587,648` bytes · SHA-256 `6AFFB697DAF08E1A79EFC2555E35DF24E8E7245CA310CD75DD561BDE6C8F0AD1`)
-  - `DelgadoLogic.OmniHub_1.2.0.0_x64.msix` (`6,835,127` bytes · SHA-256 `E0A62F7F9DB97AD15ADD10EC27CADB95BBB858A65284468F0E4B2B133134ECDD`)
-  - `DelgadoLogic.OmniHub_1.2.0.0_arm64.msix` (`6,822,979` bytes · SHA-256 `402C457ECF970A4949B61AF036BDC63BD42AC139864D699822EE96441A89690A`)
-  - `OmniHub_Portable_v1.2.0_win-arm64.zip` (`6,849,340` bytes · SHA-256 `56F377FBF25FF431357D54B7AC4607E2F11EA7BA2AD41274CAD86C6F9B1CD310`)
+  - `OmniHubSetup.exe` (`x64` · `10,596,352` bytes · SHA-256 `9A84B3D0D5B59EDB73AA7447814670E7332017562F4D3C0AC68BD5C73112A40E`)
+  - `DelgadoLogic.OmniHub_1.2.0.0_x64.msix` (`6,848,594` bytes · SHA-256 `EAF306F05FEF7C3D1C72364B2D4A334337B20F622CE47F02D3FB00BCA8284952`)
+  - `DelgadoLogic.OmniHub_1.2.0.0_arm64.msix` (`6,836,435` bytes · SHA-256 `2CDD8263745D9046DD4B486AF03606B6CAC0039717A882E84E85EF24C5CB581B`)
+  - `OmniHub_Portable_v1.2.0_win-arm64.zip` (`6,865,179` bytes · SHA-256 `92B2D7DE787DCE3DD04B640FBABFAF7FDE2E7BBA72EEDED0DD0F9A79CA260A60`)
 
+- **Cross-Vendor Multi-GPU Vulkan Layer-Split VRAM Pooler (`MultiGpuVulkanPlanner` + `AI Model Vault`)**:
+  - Enumerates physical hardware GPUs (`NVIDIA`, `AMD`, `Intel`, `Qualcomm`, skipping software `0x1414`) via Win32 DXGI (`CreateDXGIFactory1` -> `EnumAdapters1`) + `GlobalMemoryStatusEx`, computes combined cross-vendor pooled VRAM and shell-injection-free `ggml-vulkan` `--device Vulkan0,Vulkan1 --split-mode layer --tensor-split <weights> -ngl 99` arguments, enriches `omnibroker.models` with `gpuTopology`, and displays live *"Fits in Pooled VRAM / System RAM"* badges on GGUF model cards.
 - **1-Click Cross-Suite `"AI & Gaming Focus Boost"` Orchestrator (`SuiteFocusBoostService` + `suite.focus_boost`)**:
   - Pinned `#1` action in `Ctrl+Alt+Space` `QuickLauncherWindow`, live Hero Card on `MainWindow`, and `suite.focus_boost` RPC over `\\.\pipe\delgadologic-omnihub` (64 KiB cap, current-user SID ACL). Orchestrates before/after `GlobalMemoryStatusEx` physical RAM sampling, Aeon `v0.26.0` `ui.memory_saver` background tab hibernation, LogicFlow `v1.2.0` working-set reclamation, and `OmniBroker` (`127.0.0.1:38145`) GGUF readiness with strict 3s per-step fault isolation.
 - **60-Tool MCP Hub Baseline & Dependency Hardening**:
@@ -40,15 +42,17 @@ All notable public release changes across **OmniHub**, **LogicFlow**, **Aeon Bro
 ## LogicFlow `v1.2.0` (`x64` + `ARM64`) — Stable (2026-12-25)
 
 - **Installers & Packages**:
-  - `LogicFlowSetup.exe` (`x64` · `185,033,216` bytes · SHA-256 `B38F20C9D2D118B07526BBF3B3BA2FB091839A00FE279F9D0C758A4BE448A8C3`)
-  - `LogicFlowSetup_arm64.exe` (`arm64` · `177,101,824` bytes · SHA-256 `794050CFDE6685844EF8595A64682B158A032F9AA1407C427C45BAF3F344AC32`)
-  - `DelgadoLogic.LogicFlow_1.2.0.0_x64.msix` (`171,737,666` bytes · SHA-256 `B46411941BE4680826337BAC0520BDE167F7B668FB5AFE406DA0C9874CC792D8`)
-  - `DelgadoLogic.LogicFlow_1.2.0.0_arm64.msix` (`164,285,055` bytes · SHA-256 `66999072440483CB7FBC3D0BF054DAF7C94EEE330773246CD5ADD38EA55A083F`)
+  - `LogicFlowSetup.exe` (`x64` · `185,077,760` bytes · SHA-256 `F78A8D425EF5E7DED4BE752CC4AB04D0DC3EFB286655BF997AA9E9382C6772BA`)
+  - `LogicFlowSetup_arm64.exe` (`arm64` · `177,152,000` bytes · SHA-256 `5E0E7ABA91EC0319C6C4215CCCFF354A2898A77B7A13353318322944917563F2`)
+  - `DelgadoLogic.LogicFlow_1.2.0.0_x64.msix` (`171,802,916` bytes · SHA-256 `856289079446218EB9D45D027F353491E7C690D043765E288EDEBA301ADB9F97`)
+  - `DelgadoLogic.LogicFlow_1.2.0.0_arm64.msix` (`164,298,291` bytes · SHA-256 `F39EC9AF61A89EE97459826534F68956B0195C18D5AFE6B554F481FAAD7875F1`)
 
+- **Native Multi-GPU Topology, Resizable BAR (`ReBAR`) & Local AI Model-Fit Auditor (`GpuTopologyAuditor`)**:
+  - Read-only DXGI + PCIe display-class registry inspection (`lf sys gpu --json`, compact `gpuCount`/`pooledVramMb`/`maxGgufFit` in `lf status --json`, and `PageResourceMonitor` readiness card) reporting per-GPU VRAM, Resizable BAR (`>256 MB BAR` vs legacy 256 MB aperture), HAGS status, combined Cross-Vendor Vulkan pooled VRAM, auto `--tensor-split` weights, and Max Recommended Local GGUF Tier (`70B`/`32B`/`14B`/`8B`/`4B`/`2B`).
 - **Deterministic Zero-Delete Cleanup Dry-Run & Byte-Preview Engine (`CleanupDryRunEngine`)**:
   - Unlocked at `$0` in LogicFlow Free via Dashboard 1-click *"Preview Cleanup (Dry-Run)"* and headlessly via `lf clean --dry-run [--categories ...] [--json]`. Enumerates `%TEMP%`, DirectX/GPU shader caches, transient browser caches, crash dumps, and thumbnails strictly read-only (`0` deletes, `0` writes), vetoes NTFS `FileAttributes.ReparsePoint` junctions/symlinks prior to traversal, skips locked handles, and enforces hard protected-path exclusions for `.ssh`, credentials, DPAPI vaults, browser logins, and user documents.
 - **Sub-250ms Fast Cross-Suite Health Snapshot (`lf status --json`)**:
-  - Emits `{ version: "1.2.0", edition, techSessionRemainingHours, cpuPercent, ramUsedMb, ramTotalMb, systemDriveFreeGb, sentinelReady: true }` in `< 250ms` for OmniHub Focus Boost and RMM scripts.
+  - Emits `{ status: "OPERATIONAL", version: "1.2.0", edition, techSessionRemainingHours, cpuPercent, ramUsedMb, ramTotalMb, systemDriveFreeGb, gpuCount, pooledVramMb, maxGgufFit, sentinelReady: true }` in `< 250ms` for OmniHub Focus Boost and RMM scripts.
 
 ---
 
