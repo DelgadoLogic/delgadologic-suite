@@ -1,4 +1,4 @@
-# DelgadoLogic Suite — Official Releases, Verification, WinGet (`x64` + `ARM64`) & Unified 60-Tool MCP Registry
+# DelgadoLogic Suite — Official Releases, Verification, WinGet (`x64` + `ARM64`) & Unified 62-Tool MCP Registry
 
 **Delgado Creative Enterprises LLC d/b/a DelgadoLogic** (District of Columbia LLC · Governing Law: District of Columbia)  
 `6218 Georgia Avenue NW, Ste 1 - 698, Washington, DC 20011-5125, USA` · **Minimum User & Licensee Age:** `18+` (or legal age of majority in your jurisdiction, whichever is higher)
@@ -13,8 +13,8 @@
 This repository is the **public cryptographic verification, WinGet distribution, MCP Registry schema, and issue-tracking front door** for the DelgadoLogic Windows 10 (1607+) & Windows 11 (**native `win-x64` and `win-arm64` Copilot+**) software ecosystem:
 
 1. **Zero-Upload Cryptographic Release Verification** — Pinned RFC 8032 Ed25519 root public key ([`keys/delgadologic_root_v1.pub.pem`](keys/delgadologic_root_v1.pub.pem), raw Base64 `sQs7iceNCUlZJ//6MFSRgOBZhruwZ9FkeGjumO2qDXw=`) + interactive browser-RAM SHA-256 & Ed25519 verifier at [`https://audit.delgadologic.tech`](https://audit.delgadologic.tech) (`0` bytes uploaded).
-2. **WinGet Package Manifests (`1.12.0` · `x64` & `ARM64`)** — Validated community package manifests ([`winget/manifests/d/DelgadoLogic/`](winget/manifests/d/DelgadoLogic)) for `DelgadoLogic.OmniHub` (`v1.2.0`), `DelgadoLogic.LogicFlow` (`v1.2.0`), and `DelgadoLogic.AeonBrowser` (`v0.26.0`).
-3. **Unified 60-Tool Local MCP Registry Manifest (`v0.26.0`)** — Official Model Context Protocol (`2025-12-11` schema) & Windows 11 On-Device Agent Registry (`odr.exe`) server definition ([`mcp/server.json`](mcp/server.json)) hardened by a 4-layer indirect DOM Prompt-Injection Firewall and atomic pre-dispatch `url-guard` SSRF validation.
+2. **WinGet Package Manifests (`1.12.0` · `x64` & `ARM64`)** — Validated community package manifests ([`winget/manifests/d/DelgadoLogic/`](winget/manifests/d/DelgadoLogic)) for `DelgadoLogic.OmniHub` (`v1.3.0`), `DelgadoLogic.LogicFlow` (`v1.3.0`), and `DelgadoLogic.AeonBrowser` (`v0.27.0`).
+3. **Unified 62-Tool Local MCP Registry Manifest (`v0.27.0`)** — Official Model Context Protocol (`2025-12-11` schema) & Windows 11 On-Device Agent Registry (`odr.exe`) server definition ([`mcp/server.json`](mcp/server.json)) hardened by a 4-layer indirect DOM Prompt-Injection Firewall and atomic pre-dispatch `url-guard` SSRF validation.
 4. **Interactive "Try in Browser" Sandboxes, Signed `/changelog` + `/feed.xml` & MSP ROI Calculator (`EN` / `ES`)** — Test the 4-Layer WebMCP Prompt-Injection Firewall Playground, `LF-TECH` Single-PC & Multi-PC Fleet HTML Report Previewer, and `Ctrl+Alt+Space` + `HyperStore` FastCDC Dedup Simulator live at [`https://delgadologic.tech/sandbox`](https://delgadologic.tech/sandbox), subscribe to [`https://delgadologic.tech/feed.xml`](https://delgadologic.tech/feed.xml), and model repair-shop fleet savings at [`https://delgadologic.tech/technician`](https://delgadologic.tech/technician).
 5. **Public Issue Tracker & Changelogs** — Structured bug reports, feature requests, [`CHANGELOG.md`](CHANGELOG.md), [`SECURITY.md`](SECURITY.md), and [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md).
 
@@ -30,24 +30,24 @@ All packages target **Windows 10 (version 1607 / build 14393+) and Windows 11 (`
 
 | Product & Version | Arch | Artifact | Exact Bytes | SHA-256 Checksum | Direct Download / WinGet |
 | :--- | :---: | :--- | ---: | :--- | :--- |
-| **OmniHub `v1.2.0`** (`$0.00` Forever) | `x64` | `OmniHubSetup.exe` | `10,596,352` | `9A84B3D0D5B59EDB73AA7447814670E7332017562F4D3C0AC68BD5C73112A40E` | [`OmniHubSetup.exe`](https://delgadologic.tech/downloads/OmniHubSetup.exe)<br>`winget install DelgadoLogic.OmniHub` |
-| **OmniHub `v1.2.0`** (`$0.00` Forever) | `arm64` | `OmniHub_Portable_v1.2.0_win-arm64.zip` | `6,865,179` | `92B2D7DE787DCE3DD04B640FBABFAF7FDE2E7BBA72EEDED0DD0F9A79CA260A60` | [Downloads Portal](https://delgadologic.tech/download) |
-| **LogicFlow `v1.2.0`** (Free `$0` / Pro `$14.99` Launch / Team-10 `$79` Launch / Tech USB `$149/yr`) | `x64` | `LogicFlowSetup.exe` | `185,077,760` | `F78A8D425EF5E7DED4BE752CC4AB04D0DC3EFB286655BF997AA9E9382C6772BA` | [`LogicFlowSetup.exe`](https://delgadologic.tech/downloads/LogicFlowSetup.exe)<br>`winget install DelgadoLogic.LogicFlow` |
-| **LogicFlow `v1.2.0`** | `arm64` | `LogicFlowSetup_arm64.exe` | `177,152,000` | `5E0E7ABA91EC0319C6C4215CCCFF354A2898A77B7A13353318322944917563F2` | [`LogicFlowSetup_arm64.exe`](https://delgadologic.tech/downloads/LogicFlowSetup_arm64.exe) |
-| **Aeon Browser `v0.26.0`** (`$0.00` Forever + `Aeon Pro` Waitlist) | `x64` | `AeonSetup.exe` | `34,461,696` | `C1CB2FD6A2EF69C0C68227C03F8A0CE6F7F933758C4FDD83F82DA9E72DC16464` | [`AeonSetup.exe`](https://delgadologic.tech/downloads/AeonSetup.exe)<br>`winget install DelgadoLogic.AeonBrowser` |
-| **Aeon Browser `v0.26.0`** *(Native `0xAA64`)* | `arm64` | `AeonSetup_arm64.exe` | `33,719,296` | `3BB4F56FF4416408D94801FAACEA237EBA3F18FDCB2C7CA744C75D01735725A9` | [`AeonSetup_arm64.exe`](https://delgadologic.tech/downloads/AeonSetup_arm64.exe) |
-| **Aeon Browser `v0.26.0`** *(Native `0xAA64`)* | `arm64` | `AeonBrowser_Portable_v0.26.0_win-arm64.zip` | `30,276,031` | `91789DA9FD64F4C747A6DD221587DA696770EA89A9F77E6D26911AAB055E8DA7` | [Downloads Portal](https://delgadologic.tech/download) |
+| **OmniHub `v1.3.0`** (`$0.00` Forever) | `x64` | `OmniHubSetup.exe` | `10,614,784` | `2E102DD44F74A23D8A99BDD2FDE00D40CA09D24F44830632DD911F1F2FF6DB71` | [`OmniHubSetup.exe`](https://delgadologic.tech/downloads/OmniHubSetup.exe)<br>`winget install DelgadoLogic.OmniHub` |
+| **OmniHub `v1.3.0`** (`$0.00` Forever) | `arm64` | `OmniHub_Portable_v1.2.0_win-arm64.zip` | `6,910,243` | `EA043BBA75A7DBCB73826C09B8FADF62C712DC29637B63F6803ACA11FB3B1642` | [Downloads Portal](https://delgadologic.tech/download) |
+| **LogicFlow `v1.3.0`** (Free `$0` / Pro `$14.99` Launch / Team-10 `$79` Launch / Tech USB `$149/yr`) | `x64` | `LogicFlowSetup.exe` | `185,180,160` | `47CB5AA3149704008222BAA847E896C3C7E6669A21DA110152089A1609785BF3` | [`LogicFlowSetup.exe`](https://delgadologic.tech/downloads/LogicFlowSetup.exe)<br>`winget install DelgadoLogic.LogicFlow` |
+| **LogicFlow `v1.3.0`** | `arm64` | `LogicFlowSetup_arm64.exe` | `177,248,256` | `CF0F6C057055859AB9E722F53CD309EE7071FC19BC52EAB9207ADAF75F7B28AA` | [`LogicFlowSetup_arm64.exe`](https://delgadologic.tech/downloads/LogicFlowSetup_arm64.exe) |
+| **Aeon Browser `v0.27.0`** (`$0.00` Forever + `Aeon Pro` Waitlist) | `x64` | `AeonSetup.exe` | `34,511,872` | `5C40431909DA0F61465003BDB6335DB2C4EA3337C9402A347E73B87A53CA0E95` | [`AeonSetup.exe`](https://delgadologic.tech/downloads/AeonSetup.exe)<br>`winget install DelgadoLogic.AeonBrowser` |
+| **Aeon Browser `v0.27.0`** *(Native `0xAA64`)* | `arm64` | `AeonSetup_arm64.exe` | `33,730,560` | `00F7E1FB64CF28D16D228D563EBE4F8B40A6C39BF9116AF20570B6CB714BDC40` | [`AeonSetup_arm64.exe`](https://delgadologic.tech/downloads/AeonSetup_arm64.exe) |
+| **Aeon Browser `v0.27.0`** *(Native `0xAA64`)* | `arm64` | `AeonBrowser_Portable_v0.26.0_win-arm64.zip` | `30,323,616` | `09201D289AFB868F9ABBFEAEA17A46761FB1C379CFDE4121CEA775BEDC6C38B5` | [Downloads Portal](https://delgadologic.tech/download) |
 
 ### Official Dual-Architecture `.msix` Packages (`x64` & `ARM64`)
 
 | MSIX Package | Arch | Exact Bytes | SHA-256 Checksum |
 | :--- | :---: | ---: | :--- |
-| `DelgadoLogic.OmniHub_1.2.0.0_x64.msix` | `x64` | `6,848,594` | `EAF306F05FEF7C3D1C72364B2D4A334337B20F622CE47F02D3FB00BCA8284952` |
-| `DelgadoLogic.OmniHub_1.2.0.0_arm64.msix` | `arm64` | `6,836,435` | `2CDD8263745D9046DD4B486AF03606B6CAC0039717A882E84E85EF24C5CB581B` |
-| `DelgadoLogic.LogicFlow_1.2.0.0_x64.msix` | `x64` | `171,802,916` | `856289079446218EB9D45D027F353491E7C690D043765E288EDEBA301ADB9F97` |
-| `DelgadoLogic.LogicFlow_1.2.0.0_arm64.msix` | `arm64` | `164,298,291` | `F39EC9AF61A89EE97459826534F68956B0195C18D5AFE6B554F481FAAD7875F1` |
-| `DelgadoLogic.AeonBrowser_0.26.0.0_x64.msix` | `x64` | `31,997,360` | `22A23EB07C66B7CCE0AD053B91541786872AD879856986F887348F72AD403261` |
-| `DelgadoLogic.AeonBrowser_0.26.0.0_arm64.msix` | `arm64` | `30,719,112` | `4C28DFD60EB3EF3919D8F4675BFABD1EF1AFE0C7BA948D8497E8F84E6936BCE9` |
+| `DelgadoLogic.OmniHub_1.2.0.0_x64.msix` | `x64` | `6,877,428` | `5E2234E33B515F679AD376C3D6A76339FCC095D63D92D5B7D724CCB4994F5D94` |
+| `DelgadoLogic.OmniHub_1.2.0.0_arm64.msix` | `arm64` | `6,865,263` | `2092F834DAAC924E0D761DEF9126FB1DE22FAD4DB4E7A35AFA1115CC987BC42D` |
+| `DelgadoLogic.LogicFlow_1.2.0.0_x64.msix` | `x64` | `171,887,953` | `D4AFB9571A5B9F24909471CD2555B631A870510DCF73E3F849080919016A8470` |
+| `DelgadoLogic.LogicFlow_1.2.0.0_arm64.msix` | `arm64` | `164,442,538` | `AC77FE7FBB9ED3BEA8516EF92B64EFEC67CA6EA33D5C75A6B499F6C1D948A089` |
+| `DelgadoLogic.AeonBrowser_0.26.0.0_x64.msix` | `x64` | `32,048,419` | `A5BD255507F052BCFD4500C9394C65E725C62070F60C690E0AAA04EE867DA9EA` |
+| `DelgadoLogic.AeonBrowser_0.26.0.0_arm64.msix` | `arm64` | `30,768,913` | `4B113F1182D26FA6F3C29F4626590ED4332982A879146A70609146EE750CB93C` |
 
 ### Verify Any Downloaded Binary Zero-Upload in Browser or PowerShell
 
@@ -58,6 +58,7 @@ All packages target **Windows 10 (version 1607 / build 14393+) and Windows 11 (`
    ```
 
 Live machine-readable manifests & feeds:
+- **Machine-Readable B2A (`llmstxt.org`) Corpora**: [`https://docs.delgadologic.tech/llms.txt`](https://docs.delgadologic.tech/llms.txt) ([`llms-full.txt`](https://docs.delgadologic.tech/llms-full.txt)) · [`https://delgadologic.tech/llms.txt`](https://delgadologic.tech/llms.txt) · [`https://browseaeon.com/llms.txt`](https://browseaeon.com/llms.txt)
 - **Signed Release Changelog & Atom Feed**: [`https://delgadologic.tech/changelog`](https://delgadologic.tech/changelog) · [`https://delgadologic.tech/feed.xml`](https://delgadologic.tech/feed.xml)
 - **Downloads Manifest**: [`https://delgadologic.tech/downloads-manifest.json`](https://delgadologic.tech/downloads-manifest.json)
 - **Product Catalog API**: [`https://api.delgadologic.tech/v1/products`](https://api.delgadologic.tech/v1/products)
@@ -89,22 +90,24 @@ MCowBQYDK2VwAyEAsQs7iceNCUlZJ//6MFSRgOBZhruwZ9FkeGjumO2qDXw=
 
 ## 3. Product Ecosystem Overview
 
-### OmniHub (`v1.2.0` · .NET 10.0 LTS `x64` + `ARM64` · `$0.00` Forever)
+### OmniHub (`v1.3.0` · .NET 10.0 LTS `x64` + `ARM64` · `$0.00` Forever)
+- **Zero-Cloud Local PDF, Markdown & Log RAG Vault (`LocalDocumentExtractor` + `SharedRagIndexService`)**: Pure managed PDF 1.3-2.0 (`/FlateDecode` + `ToUnicode` CMap, `32 MiB` input / `8 MiB` decompressed / `4,096`-entry CMap anti-bomb caps, UNC/ADS/reparse/credential exclusions) & `.md`/`.txt`/`.log`/`.json`/`.csv` indexer (`rag.ingest_file`), plus **Air-Gapped `.dllic` Offline License Import & Self-Service Laptop Seat Release** (`UnifiedLicenseHubService`).
 - **Cross-Vendor Multi-GPU Vulkan Layer-Split VRAM Pooler (`MultiGpuVulkanPlanner`)**: Enumerates all physical hardware GPUs (`NVIDIA`, `AMD`, `Intel`, `Qualcomm`) via Win32 DXGI and launches MIT user-mode `ggml-vulkan` in pipeline-parallel layer-split mode (`--device Vulkan0,Vulkan1 --split-mode layer --tensor-split <weights> -ngl 99`)—pooling VRAM across mixed-vendor GPUs on Windows 11 with zero kernel drivers and live *"Fits in Pooled VRAM / System RAM"* badges in `AI Model Vault`.
-- **1-Click Cross-Suite `"AI & Gaming Focus Boost"` (`SuiteFocusBoostService` / `suite.focus_boost`)**: Bounded 3s fault-isolated RAM reclamation coordinating `GlobalMemoryStatusEx`, Aeon Browser `v0.26.0` `ui.memory_saver` background WebView2 tab hibernation, LogicFlow `v1.2.0` working-set trimming, and `OmniBroker` (`127.0.0.1:38145`) GGUF readiness—pinned `#1` in `Ctrl+Alt+Space` HUD and on `MainWindow`.
+- **1-Click Cross-Suite `"AI & Gaming Focus Boost"` (`SuiteFocusBoostService` / `suite.focus_boost`)**: Bounded 3s fault-isolated RAM reclamation coordinating `GlobalMemoryStatusEx`, Aeon Browser `v0.27.0` `ui.memory_saver` background WebView2 tab hibernation, LogicFlow `v1.3.0` working-set trimming, and `OmniBroker` (`127.0.0.1:38145`) GGUF readiness—pinned `#1` in `Ctrl+Alt+Space` HUD and on `MainWindow`.
 - **Global `Ctrl+Alt+Space` Quick-Launcher HUD & Zero-UAC `HKCU\Software\Classes` Explorer Verbs**: Frameless `#060A14` HUD (`DWMWCP_ROUND`) + per-user right-click verbs (*"Deep-Audit with LogicFlow Sentinel"*, *"Pack Folder to HyperStore .lfc Archive"*, *"Summarize in Aeon Local AI"*) with canonical path/ADS/reparse-point safety and 1-click clean removal (`--unregister-shell`).
-- **64 KiB Named-Pipe Control Plane, Shared GGUF Vault & 60-Tool MCP Hub**: Zero-copy NTFS `CreateHardLinkW` GGUF deduplication (`Gemma 4`, `Qwen3-4B`, `bge-small-en-v1.5`) and 1-click MCP configuration for Claude Desktop, Cursor, Windsurf, VS Code, Antigravity, and Windows 11 `odr.exe`.
+- **64 KiB Named-Pipe Control Plane, Shared GGUF Vault & 62-Tool MCP Hub**: Zero-copy NTFS `CreateHardLinkW` GGUF deduplication (`Gemma 4`, `Qwen3-4B`, `bge-small-en-v1.5`) and 1-click MCP configuration for Claude Desktop, Cursor, Windsurf, VS Code, Antigravity, and Windows 11 `odr.exe`.
 
-### LogicFlow (`v1.2.0` · .NET 10.0 LTS `x64` + `ARM64` · `$0` Free / `$14.99` Launch Pro / `$79` Launch Team-10 / `$149/yr` Technician USB)
-- **LogicFlow Free (`$0` Forever, 0 telemetry)**: Unlocks all interactive personal maintenance — **Native Multi-GPU Topology, Resizable BAR (`ReBAR`) & Local AI Readiness Auditor** (`GpuTopologyAuditor` / `lf sys gpu --json`), **Deterministic Zero-Delete Cleanup Dry-Run & Byte-Preview** (`CleanupDryRunEngine` / `lf clean --dry-run --json` with NTFS junction immunity & hard credential exclusions), Junk Cleaner, Memory Optimizer, `/boost` Turbo Mode, Windows 11 24H2/25H2 Recall & Click-to-Do GPO Guard, 16-rule Defender ASR Hardener, Registry Surgeon (`.reg` rollback), DirectStorage-safe (`dstorage.dll`) NTFS WOF `XPRESS16K` Game Vault, and **HyperStore `.lfc` Visual Archive Browser, Snapshot Diff & Single-File Extractor**.
+### LogicFlow (`v1.3.0` · .NET 10.0 LTS `x64` + `ARM64` · `$0` Free / `$14.99` Launch Pro / `$79` Launch Team-10 / `$149/yr` Technician USB)
+- **LogicFlow Free (`$0` Forever, 0 telemetry)**: Unlocks all interactive personal maintenance — **Native BSOD & Minidump (`*.dmp`) Root-Cause Analyzer** (`MinidumpAnalyzerEngine` / `lf sys crash --json`, 40+ bugchecks, third-party `.sys` ranking, `Kernel-Power 41` / `WHEA 18/19` correlation, 0 symbol-server pings), **Air-Gapped `.dllic` CLI** (`lf license hwid --json`, `lf license activate --file`, `lf license deactivate`), **Native Multi-GPU Topology, Resizable BAR (`ReBAR`) & Local AI Readiness Auditor** (`GpuTopologyAuditor` / `lf sys gpu --json`), **Deterministic Zero-Delete Cleanup Dry-Run & Byte-Preview** (`CleanupDryRunEngine` / `lf clean --dry-run --json` with NTFS junction immunity & hard credential exclusions), Junk Cleaner, Memory Optimizer, `/boost` Turbo Mode, Windows 11 24H2/25H2 Recall & Click-to-Do GPO Guard, 16-rule Defender ASR Hardener, Registry Surgeon (`.reg` rollback), DirectStorage-safe (`dstorage.dll`) NTFS WOF `XPRESS16K` Game Vault, and **HyperStore `.lfc` Visual Archive Browser, Snapshot Diff & Single-File Extractor**.
 - **LogicFlow Pro (`$14.99` 60-day launch promo / `$24.99` regular one-time · 3 Personal Household PCs, `+$9.99` 5-PC Power bump · 60-day refund)**: Adds 24/7 autonomous `LogicFlowAgent` maintenance/WOF decay compaction and full-batch `Lazarus` NTFS `$MFT` + raw physical sector carving.
 - **LogicFlow Business 10-Pack (`LF-TEAM10`, `$79` launch / `$99` regular one-time)**: Covers 10 internal commercial workstations with headless `lf.exe --json` automation (`<250ms` `lf status --json` & dry-run audit manifests), Multi-PC Fleet Executive HTML Reports, and Group Policy `TelemetryDisabled=1`.
 - **LogicFlow Technician / MSP Portable (`LF-TECH`, `$149/yr`)**: Roaming `--portable-tech` USB diagnostics & Lazarus recovery across **unlimited client repair PCs** via **72-hour ephemeral non-HWID-consuming tokens** (`--tech-cleanup`), single-PC HTML/Print Client Service Certificates, and **Multi-PC Fleet Executive HTML Reports** (`lf report --fleet-dir` across `2..500` machines · [MSP ROI Calculator](https://delgadologic.tech/technician)).
 
-### Aeon Browser (`v0.26.0` · Native Win32/DWM C++20 & Rust `x64` + `ARM64` · `$0` Forever / Aeon Pro Waitlist)
+### Aeon Browser (`v0.27.0` · Native Win32/DWM C++20 & Rust `x64` + `ARM64` · `$0` Forever / Aeon Pro Waitlist)
+- **`aeon://intelligence` Zero-Cloud Local PDF & Log RAG Workspace & Air-Gapped `.dllic` Support**: Origin-gated pure-DOM local document drop-zone (`pickAndIngestLocalRagDoc` / `queryLocalRag` over `\\.\pipe\delgadologic-omnihub`) with hybrid BM25 + Cosine chunk citations and offline Ed25519 `license.dllic` (`<= 64 KiB`) verification.
 - **Instant Tab Memory Hibernation (`Ctrl+Shift+M` / `ui.memory_saver`) & Upgraded `Ctrl+K` Command Palette**: Suspends non-active background WebView2 tabs (`ICoreWebView2_3::TrySuspend`, preserving visible Split-View panes and anti-aliased GDI+ sleeping badges with instant auto-wake) + single-keystroke `Ctrl+K` fuzzy tab/workspace/command overlay.
-- **Native `x64` + `ARM64` (`0xAA64`), Side-by-Side Split-View (`Ctrl+Shift+S`), Workspaces & 128,500+ C++ Shields**: Dual-WebView2 panes with privileged-route isolation, color-coded Workspace Tab Groups (`Work`, `Research`, `Sovereign`), `Alt+R` Closed-Shadow-DOM Obsidian Reader Mode + 0-cloud Local AI TL;DR, and Rust `aeon_router.dll` (ByeDPI TLS SNI splitter, pure-Rust `arti-client` Tor + `.onion` v3, native `x64`/`ARM64` `snowflake-client.exe v2.15.5` WebRTC bridge).
-- **60-Tool `@delgadologic/aeon-mcp v0.26.0` & 4-Layer Prompt-Injection Firewall**: Adds `aeon_extract_structured`, `aeon_compare_panes`, and SSRF-validated `aeon_session_playbook`, protected by invisible Unicode/CSS DOM trap pruning, CSPRNG-nonced `<UNTRUSTED_WEB_CONTENT>` fences, full IPv4/IPv6/IMDS/DNS-rebinding SSRF blocking, and `INJECTION_GATE` human approval enforcement.
+- **Native `x64` + `ARM64` (`0xAA64`), Side-by-Side Split-View (`Ctrl+Shift+S`), Workspaces & 146,000+ C++ Shields**: Dual-WebView2 panes with privileged-route isolation, color-coded Workspace Tab Groups (`Work`, `Research`, `Sovereign`), `Alt+R` Closed-Shadow-DOM Obsidian Reader Mode + 0-cloud Local AI TL;DR, and Rust `aeon_router.dll` (ByeDPI TLS SNI splitter, pure-Rust `arti-client` Tor + `.onion` v3, native `x64`/`ARM64` `snowflake-client.exe v2.15.5` WebRTC bridge).
+- **62-Tool `@delgadologic/aeon-mcp v0.27.0` & 4-Layer Prompt-Injection Firewall**: Adds `aeon_rag_ingest_document` (`32 MiB` zero-cloud PDF/log RAG), `delgadologic_crash_diagnostics` (`execFile` pre-spawn-guarded `lf sys crash`), `aeon_extract_structured`, `aeon_compare_panes`, and SSRF-validated `aeon_session_playbook`, protected by invisible Unicode/CSS DOM trap pruning, CSPRNG-nonced `<UNTRUSTED_WEB_CONTENT>` fences, full IPv4/IPv6/IMDS/DNS-rebinding SSRF blocking, and `INJECTION_GATE` human approval enforcement.
 
 ---
 

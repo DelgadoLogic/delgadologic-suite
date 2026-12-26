@@ -1,16 +1,16 @@
 # Third-Party Open-Source Software & Font Notices
 
-**Document Version**: 1.2.0  
+**Document Version**: 1.3.0  
 **Effective Date / Last Updated**: December 25, 2026  
 **Entity**: Delgado Creative Enterprises LLC d/b/a DelgadoLogic  
 **Postal Address**: 6218 Georgia Avenue NW, Ste 1 - 698, Washington, DC 20011-5125, USA  
-**Applies To**: OmniHub v1.2.0 (`OmniHub.exe` x64 & ARM64), LogicFlow v1.2.0 Desktop Suite (`LogicFlow.exe`, `lf.exe`, `LogicFlowAgent.exe` x64 & ARM64), Aeon Browser v0.26.0 (`Aeon.exe`, `aeon_router.dll`, `aeon_ai.dll` x64 & ARM64), `@delgadologic/aeon-mcp` v0.26.0, Website (`https://delgadologic.tech`, `https://browseaeon.com`, `https://docs.delgadologic.tech`, `https://audit.delgadologic.tech`), and Cloud Infrastructure
+**Applies To**: OmniHub v1.3.0 (`OmniHub.exe` x64 & ARM64), LogicFlow v1.3.0 Desktop Suite (`LogicFlow.exe`, `lf.exe`, `LogicFlowAgent.exe` x64 & ARM64), Aeon Browser v0.27.0 (`Aeon.exe`, `aeon_router.dll`, `aeon_ai.dll` x64 & ARM64), `@delgadologic/aeon-mcp` v0.27.0, Website (`https://delgadologic.tech`, `https://browseaeon.com`, `https://docs.delgadologic.tech`, `https://audit.delgadologic.tech`), and Cloud Infrastructure
 
 ---
 
 ## 1. Overview
 
-The DelgadoLogic product suite (OmniHub v1.2.0, LogicFlow v1.2.0, and Aeon Browser v0.26.0 across `win-x64` and `win-arm64`) is developed by **Delgado Creative Enterprises LLC d/b/a DelgadoLogic** and incorporates open-source libraries, runtime components, standalone pluggable transport binaries, filter rule lists, and redistributable fonts made available by their respective authors under open-source licenses (`MIT`, `Apache-2.0`, `BSD-2-Clause`, `BSD-3-Clause`, `ISC`, `MIT-0`, `Public Domain`, `SIL Open Font License 1.1`, `CC BY 4.0`, and standalone unmodified child-process transport/filter data licenses noted in Section 2.2).
+The DelgadoLogic product suite (OmniHub v1.3.0, LogicFlow v1.3.0, and Aeon Browser v0.27.0 across `win-x64` and `win-arm64`) is developed by **Delgado Creative Enterprises LLC d/b/a DelgadoLogic** and incorporates open-source libraries, runtime components, standalone pluggable transport binaries, filter rule lists, and redistributable fonts made available by their respective authors under open-source licenses (`MIT`, `Apache-2.0`, `BSD-2-Clause`, `BSD-3-Clause`, `ISC`, `MIT-0`, `Public Domain`, `SIL Open Font License 1.1`, `CC BY 4.0`, and standalone unmodified child-process transport/filter data licenses noted in Section 2.2).
 
 This document provides the copyright notices, license attributions, and full license texts required by those components.
 
@@ -47,9 +47,9 @@ Nothing below is bundled inside `LogicFlowSetup.exe` or downloaded automatically
 > **Note on Internal Test Frameworks**:
 > - Test-only frameworks (`xunit` `2.5.3` [Apache-2.0], `xunit.runner.visualstudio` `2.5.3` [Apache-2.0], `Moq` `4.20.72` [BSD-3-Clause], `coverlet.collector` `6.0.0` [MIT], and `Microsoft.NET.Test.Sdk` `17.8.0` [MIT]) are used solely during internal automated builds (`LogicFlow.Tests`) and are not distributed to end users.
 
-### 2.2 Aeon Browser v0.26.0 (`x64` & `ARM64`) Open-Source Runtime, Pluggable Transports & Filter Lists
+### 2.2 Aeon Browser v0.27.0 (`x64` & `ARM64`) Open-Source Runtime, Pluggable Transports & Filter Lists
 
-The following native C++/Rust libraries, standalone child-process transport executables (`x64` and `arm64`), MCP packages (`@delgadologic/aeon-mcp` v0.26.0, 60 tools), and ad/tracker filter rule lists are distributed with or referenced by Aeon Browser v0.26.0 (`AeonSetup.exe` / `DelgadoLogic.AeonBrowser_0.26.0.0_{x64,arm64}.msix`):
+The following native C++/Rust libraries, standalone child-process transport executables (`x64` and `arm64`), MCP packages (`@delgadologic/aeon-mcp` v0.27.0, 62 tools), and ad/tracker filter rule lists are distributed with or referenced by Aeon Browser v0.27.0 (`AeonSetup.exe` / `DelgadoLogic.AeonBrowser_0.26.0.0_{x64,arm64}.msix`):
 
 | Component / Artifact | Version | Module / Boundary | License | Copyright / Author | Upstream URL |
 | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -60,8 +60,8 @@ The following native C++/Rust libraries, standalone child-process transport exec
 | **Snowflake Pluggable Transport (`snowflake-client.exe`)** | `v2.15.5` | Standalone WebRTC censorship-circumvention child executable invoked by `arti-client` over PT v1 stdio/SOCKS5 | BSD-3-Clause | Copyright (c) 2016–2026 The Tor Project, Inc. | https://gitlab.torproject.org/tpo/anti-censorship/pluggable-transports/snowflake |
 | **shadowsocks-rust (`ss-local.exe`)** | `1.x` | Standalone AEAD SOCKS5 child executable (`bin/ss-local.exe`) | MIT | Copyright (c) Shadowsocks Contributors | https://github.com/shadowsocks/shadowsocks-rust |
 | **Psiphon Tunnel Core (`psiphon3.exe`)** | `3.x` | Unmodified standalone child executable (`bin/psiphon3.exe`) invoked strictly via OS process spawn + loopback SOCKS5 (never linked into `Aeon.exe` or `aeon_router.dll`) | GPL-3.0 (standalone child binary; unmodified upstream source at URL) | Copyright (c) Psiphon Inc. | https://github.com/Psiphon-Labs/psiphon-tunnel-core |
-| **Model Context Protocol TypeScript SDK (`@modelcontextprotocol/sdk`)** | `1.x` | Unified 60-tool local MCP server (`agent/aeon-mcp`) | MIT | Copyright (c) Anthropic, PBC and Model Context Protocol Contributors | https://github.com/modelcontextprotocol/typescript-sdk |
-| **EasyList, EasyPrivacy, Peter Lowe & uBlock Origin Filter Lists** | Curated snapshot (`128,000+` rules) | Plain-text filter rule data (`resources/filters/easylist.txt`) | GPL-3.0 / CC BY-SA 3.0 / Public filter data attributions | Copyright (c) The EasyList Authors, Peter Lowe, and Raymond Hill / uBlock Origin Contributors | https://easylist.to/ · https://github.com/uBlockOrigin/uAssets |
+| **Model Context Protocol TypeScript SDK (`@modelcontextprotocol/sdk`)** | `1.x` | Unified 62-tool local MCP server (`agent/aeon-mcp`) | MIT | Copyright (c) Anthropic, PBC and Model Context Protocol Contributors | https://github.com/modelcontextprotocol/typescript-sdk |
+| **EasyList, EasyPrivacy, Peter Lowe & uBlock Origin Filter Lists** | Curated snapshot (`146,000+` rules) | Plain-text filter rule data (`resources/filters/easylist.txt`) | GPL-3.0 / CC BY-SA 3.0 / Public filter data attributions | Copyright (c) The EasyList Authors, Peter Lowe, and Raymond Hill / uBlock Origin Contributors | https://easylist.to/ · https://github.com/uBlockOrigin/uAssets |
 
 ---
 

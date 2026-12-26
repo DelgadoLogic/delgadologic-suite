@@ -1,15 +1,17 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.DelgadoLogic/delgadologic-suite",
-  "title": "DelgadoLogic Unified 60-Tool Local MCP Suite",
-  "description": "Unified 60-tool local MCP hub for Aeon Browser, OmniHub RAG, Sentinel Verify, and Game-Sync.",
-  "version": "0.26.0",
+  "title": "DelgadoLogic Unified 62-Tool Local MCP Suite",
+  "description": "Unified 62-tool local MCP hub for Aeon Browser, OmniHub RAG, Sentinel Verify, and Game-Sync.",
+  "version": "0.27.0",
   "websiteUrl": "https://docs.delgadologic.tech/mcp-hub.html",
   "icons": [
     {
       "src": "https://browseaeon.com/aeon_256.png",
       "mimeType": "image/png",
-      "sizes": ["256x256"],
+      "sizes": [
+        "256x256"
+      ],
       "theme": "dark"
     }
   ],
@@ -23,7 +25,7 @@
       "registryType": "npm",
       "registryBaseUrl": "https://registry.npmjs.org",
       "identifier": "@delgadologic/aeon-mcp",
-      "version": "0.26.0",
+      "version": "0.27.0",
       "runtimeHint": "npx",
       "transport": {
         "type": "stdio"
@@ -36,7 +38,7 @@
       "address": "6218 Georgia Avenue NW, Ste 1 - 698, Washington, DC 20011-5125",
       "governingLaw": "District of Columbia",
       "suite": "delgadologic-suite",
-      "toolCount": 60,
+      "toolCount": 62,
       "entrypoint": "dist/index.js",
       "minimumAge": "18+",
       "securityFeatures": [
@@ -46,16 +48,23 @@
         "split-view-privileged-route-isolation",
         "playbook-pre-dispatch-url-guard-validation",
         "structured-extractor-nonce-sanitization",
-        "injection-gate-human-approval"
+        "injection-gate-human-approval",
+        "local-pdf-log-rag-anti-bomb-path-guard",
+        "crash-diagnostics-execfile-pre-spawn-guard"
       ],
       "windowsOdr": {
         "cli": "odr.exe",
         "manifestVersion": "1.0",
         "serverId": "io.github.DelgadoLogic.delgadologic-suite",
-        "platforms": ["win32-x64", "win32-arm64"],
+        "platforms": [
+          "win32-x64",
+          "win32-arm64"
+        ],
         "mcp_config": {
           "command": "node",
-          "args": ["dist/index.js"]
+          "args": [
+            "dist/index.js"
+          ]
         },
         "namedPipes": [
           "\\\\.\\pipe\\aeon-agent",
@@ -70,7 +79,9 @@
       "server_id": "io.github.DelgadoLogic.delgadologic-suite",
       "mcp_config": {
         "command": "node",
-        "args": ["dist/index.js"]
+        "args": [
+          "dist/index.js"
+        ]
       }
     }
   }

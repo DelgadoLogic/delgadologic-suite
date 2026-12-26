@@ -4,6 +4,52 @@ All notable public release changes across **OmniHub**, **LogicFlow**, **Aeon Bro
 
 ---
 
+## Aeon Browser `v0.27.0` & `@delgadologic/aeon-mcp v0.27.0` (`62` Tools · `x64` + `ARM64`) — Developer Preview (2026-12-25)
+
+- **Installers & Packages**:
+  - `AeonSetup.exe` (`x64` · `34,511,872` bytes · SHA-256 `5C40431909DA0F61465003BDB6335DB2C4EA3337C9402A347E73B87A53CA0E95`)
+  - `AeonSetup_arm64.exe` (`arm64` `0xAA64` · `33,730,560` bytes · SHA-256 `00F7E1FB64CF28D16D228D563EBE4F8B40A6C39BF9116AF20570B6CB714BDC40`)
+  - `DelgadoLogic.AeonBrowser_0.27.0.0_x64.msix` (`32,048,419` bytes · SHA-256 `A5BD255507F052BCFD4500C9394C65E725C62070F60C690E0AAA04EE867DA9EA`)
+  - `DelgadoLogic.AeonBrowser_0.27.0.0_arm64.msix` (`30,768,913` bytes · SHA-256 `4B113F1182D26FA6F3C29F4626590ED4332982A879146A70609146EE750CB93C`)
+  - `AeonBrowser_Portable_v0.27.0_win-arm64.zip` (`30,323,616` bytes · SHA-256 `09201D289AFB868F9ABBFEAEA17A46761FB1C379CFDE4121CEA775BEDC6C38B5`)
+
+- **`aeon://intelligence` Zero-Cloud Local PDF & Log RAG Workspace**:
+  - Origin-gated (`http://`/`https://` blocked) pure-DOM local document drop-zone (`0` `.innerHTML` sinks) indexing `.pdf`, `.md`, `.txt`, `.log`, and `.json` files over `\\.\pipe\delgadologic-omnihub` (`256 KiB` cap) with offline hybrid BM25 + Cosine chunk citations, paired with `146,000+` C++ Shields and `<= 64 KiB` Ed25519 `license.dllic` support.
+- **62-Tool Unified MCP Server (`@delgadologic/aeon-mcp v0.27.0`)**:
+  - Added `aeon_rag_ingest_document` (all-or-nothing pre-IPC validation blocking UNC/SMB/device/ADS/reparse/credential paths & `> 32 MiB` files, bounded `256 KiB` pipe reader, 4-layer `prompt-guard` + active `nonce` fencing) and `delgadologic_crash_diagnostics` (`shell: false` `execFile` `lf.exe sys crash --json` with flag-smuggling & path-traversal rejection; exact `62` unique tools, `1:1` handler bijection).
+
+---
+
+## OmniHub `v1.3.0` (`x64` + `ARM64`) — Stable (2026-12-25)
+
+- **Installers & Packages**:
+  - `OmniHubSetup.exe` (`x64` · `10,614,784` bytes · SHA-256 `2E102DD44F74A23D8A99BDD2FDE00D40CA09D24F44830632DD911F1F2FF6DB71`)
+  - `DelgadoLogic.OmniHub_1.3.0.0_x64.msix` (`6,877,428` bytes · SHA-256 `5E2234E33B515F679AD376C3D6A76339FCC095D63D92D5B7D724CCB4994F5D94`)
+  - `DelgadoLogic.OmniHub_1.3.0.0_arm64.msix` (`6,865,263` bytes · SHA-256 `2092F834DAAC924E0D761DEF9126FB1DE22FAD4DB4E7A35AFA1115CC987BC42D`)
+  - `OmniHub_Portable_v1.3.0_win-arm64.zip` (`6,910,243` bytes · SHA-256 `EA043BBA75A7DBCB73826C09B8FADF62C712DC29637B63F6803ACA11FB3B1642`)
+
+- **Zero-Cloud Local PDF & Log RAG Extractor (`LocalDocumentExtractor` + `SharedRagIndexService`)**:
+  - Pure managed PDF 1.3-2.0 text extractor (`/FlateDecode` + section-scoped `ToUnicode` CMaps capped at `4,096` entries/range, `32 MiB` input / `8 MiB` decompressed / `500` streams / `2s` deadline, UNC/device/ADS/reparse/credential rejections) + `.md`/`.txt`/`.log`/`.json`/`.csv` indexing via `LocalRagVaultCard`, QuickLauncher `rag.ingest_local_file`, and `rag.ingest_file` named-pipe RPC.
+- **Air-Gapped `.dllic` Licensing & Self-Service Laptop Seat Release (`UnifiedLicenseHubService`)**:
+  - Added `license.dllic` (`<= 64 KiB` pre-read guard), `ExportAirGappedRequestJson()`, and `DeactivateLocalAndCloudSeatAsync()` (`action: "release_seat"` + zero-overwrite local seat cleanup).
+
+---
+
+## LogicFlow `v1.3.0` (`x64` + `ARM64`) — Stable (2026-12-25)
+
+- **Installers & Packages**:
+  - `LogicFlowSetup.exe` (`x64` · `185,180,160` bytes · SHA-256 `47CB5AA3149704008222BAA847E896C3C7E6669A21DA110152089A1609785BF3`)
+  - `LogicFlowSetup_arm64.exe` (`arm64` · `177,248,256` bytes · SHA-256 `CF0F6C057055859AB9E722F53CD309EE7071FC19BC52EAB9207ADAF75F7B28AA`)
+  - `DelgadoLogic.LogicFlow_1.3.0.0_x64.msix` (`171,887,953` bytes · SHA-256 `D4AFB9571A5B9F24909471CD2555B631A870510DCF73E3F849080919016A8470`)
+  - `DelgadoLogic.LogicFlow_1.3.0.0_arm64.msix` (`164,442,538` bytes · SHA-256 `AC77FE7FBB9ED3BEA8516EF92B64EFEC67CA6EA33D5C75A6B499F6C1D948A089`)
+
+- **Native BSOD & Minidump (`*.dmp`) Root-Cause Analyzer (`MinidumpAnalyzerEngine` — Unlocked at `$0` Free)**:
+  - Safe managed C# `MDMP` (`0x504D444D`) & 64-bit `KBUGCHECK_DATA` parser (`NumberOfStreams <= 256`, `64 MiB` cap, UNC/ADS/reparse rejected, `0` symbol-server pings) mapping `40+` bugchecks, ranking third-party `.sys`/`.dll` drivers, correlating read-only `Kernel-Power 41` / `WHEA 18/19` / `BugCheck 1001` events, exposing `lf sys crash [--dir <path>|--file <dmp>] [--json]`, and enriching `< 250ms` `lf status --json` (`recentCrashCount`, `lastBugcheckSummary`), `PageMonitor` `BsodCrashAuditorCard`, and sanitized `LF-TECH` HTML certificates.
+- **Air-Gapped `.dllic` & Offline CLI Seat Management**:
+  - Added `lf license hwid --json`, `lf license activate --file <path.dllic>` (`<= 64 KiB` Ed25519 envelope verification), and `lf license deactivate [--local]`.
+
+---
+
 ## Aeon Browser `v0.26.0` & `@delgadologic/aeon-mcp v0.26.0` (`60` Tools · `x64` + `ARM64`) — Developer Preview (2026-12-25)
 
 - **Installers & Packages**:
