@@ -191,7 +191,7 @@ All notable public release changes across **OmniHub**, **LogicFlow**, **Aeon Bro
 
 ## Aeon Browser `v0.23.0` — Developer Preview (2026-12-20)
 
-- **Censorship Circumvention & Smart SOCKS5 (`aeon_router.dll` AeonCE v2.0)**, **128,500+ C++ Shields, `Alt+T` Local AI Page Translation, MV3 Extensions & 1-Click Browser Importer**.
+- **Censorship Circumvention & Smart SOCKS5 (`aeon_router.dll` AeonCE v2.0)**, **146,000+ C++ Shields, `Alt+T` Local AI Page Translation, MV3 Extensions & 1-Click Browser Importer**.
 
 ---
 
