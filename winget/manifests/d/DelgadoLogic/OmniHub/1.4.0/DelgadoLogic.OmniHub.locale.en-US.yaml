@@ -1,0 +1,37 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.12.0.schema.json
+
+PackageIdentifier: DelgadoLogic.OmniHub
+PackageVersion: 1.4.0
+PackageLocale: en-US
+Publisher: Delgado Creative Enterprises LLC d/b/a DelgadoLogic
+PublisherUrl: https://delgadologic.tech
+PublisherSupportUrl: https://delgadologic.tech/support
+PrivacyUrl: https://delgadologic.tech/legal/privacy
+Author: Manuel Alejandro Delgado
+PackageName: DelgadoLogic OmniHub
+PackageUrl: https://delgadologic.tech/omnihub
+License: Proprietary
+LicenseUrl: https://delgadologic.tech/legal/terms
+Copyright: Copyright (c) 2026 Delgado Creative Enterprises LLC d/b/a DelgadoLogic
+ShortDescription: Unified .NET 10 LTS hub for LogicFlow & Aeon with AES-256-GCM .dlmig PC Migration Kit, Zero-Cloud PDF RAG, Multi-GPU VRAM Pool, .dllic, and 64-tool MCP.
+Description: |-
+  DelgadoLogic OmniHub v1.4.0 ($0.00 forever) is the unified .NET 10 LTS Windows desktop command center for the DelgadoLogic ecosystem.
+  Features a 1-click Passphrase-Encrypted Laptop-to-Laptop Migration Kit (DLMIG1 .dlmig, PBKDF2-HMAC-SHA256 600,000 iterations, AES-256-GCM w/ AAD, WinGet app stack, settings, Shared RAG, Aeon bookmarks — excludes DPAPI passwords/cookies), Zero-Cloud Local PDF & Log RAG Vault (FlateDecode/ToUnicode 32 MiB/8 MiB/4,096 CMap anti-bomb caps, BM25 + Cosine, rag.ingest_file pipe RPC), air-gapped Ed25519 .dllic offline license import (64 KiB cap) + self-service seat release, cross-vendor Multi-GPU Vulkan Layer-Split VRAM Pooling, 1-click Focus Boost (suite.focus_boost), frameless Ctrl+Alt+Space Quick-Launcher HUD, zero-UAC HKCU Explorer verbs, Gemma 4/Qwen3-4B GGUF model vault with NTFS hard-link deduplication, 64-tool Unified Local MCP Hub, HyperStore .lfc snapshots, and fail-closed Ed25519 + SHA-256 update verification with zero telemetry by default.
+Moniker: omnihub
+Tags:
+  - ai
+  - delgadologic
+  - explorer-integration
+  - focus-boost
+  - gguf
+  - launcher
+  - mcp
+  - migration
+  - pdf
+  - privacy
+  - productivity
+  - rag
+  - utility
+ReleaseNotesUrl: https://github.com/DelgadoLogic/delgadologic-suite/blob/main/CHANGELOG.md
+ManifestType: defaultLocale
+ManifestVersion: 1.12.0

@@ -4,6 +4,50 @@ All notable public release changes across **OmniHub**, **LogicFlow**, **Aeon Bro
 
 ---
 
+## Aeon Browser `v0.28.0` & `@delgadologic/aeon-mcp v0.28.0` (`64` Tools · `x64` + `ARM64`) — Developer Preview (2026-12-26)
+
+- **Installers & Packages**:
+  - `AeonSetup.exe` (`x64` · `34,541,056` bytes · SHA-256 `8BB0674B318F75909BFE3F8602E33585428BE36F46CAA6A2557279E33B3529D6`)
+  - `AeonSetup_arm64.exe` (`arm64` `0xAA64` · `33,769,472` bytes · SHA-256 `728C90C80B8F22C7CB86267314BCAB02467B53B6629F8B915C59521CF59B8BE7`)
+  - `DelgadoLogic.AeonBrowser_0.28.0.0_x64.msix` (`32,080,153` bytes · SHA-256 `534CC6413099905A6237D607A36BB8673E549130771F02C3BD730AEBEA06EF1D`)
+  - `DelgadoLogic.AeonBrowser_0.28.0.0_arm64.msix` (`30,802,665` bytes · SHA-256 `FE6F4C23C17C5ABD4E4ABA69A7263948FA8071AC32934138199D15EE05E2AF6C`)
+  - `AeonBrowser_Portable_v0.28.0_win-arm64.zip` (`30,356,063` bytes · SHA-256 `2A6BE3A20BFC56FF7B6563F03A870233A7FF98D7D06F1939066D7C9115073123`)
+
+- **1-Click Offline `.mhtml` / Markdown Page Archiver (`Ctrl+S` + `AppMenu` + `Ctrl+K` + `page.archive`) & Full Menu Polish**:
+  - Bounded WebView2 `Page.captureSnapshot` offline archival with optional 1-step `rag.ingest_file` local RAG indexing, live 4-way `25%..500%` `AppMenu` zoom + `F11` borderless fullscreen, dynamic `Sovereign Local` profile row, and `Ctrl+Shift+Del` Clear Browsing Data modal (`0` dead menu items).
+- **Zero-Leak Closed-Shadow-DOM Local Clipboard Secret Guard (`ClipboardGuard`)**:
+  - On-device `< 5ms` capture-phase paste DLP (`<= 256 KiB`, `0` network calls) detecting `sk-`, `ghp_`/`github_pat_`, `AKIA`, `AIza`, `[sr]k_live_`, `xox[baprs]-`, PEM private keys, `.env` secrets, and JWTs on external `http://`/`https://` pages inside `attachShadow({ mode: "closed" })`.
+- **64-Tool Unified MCP Server (`@delgadologic/aeon-mcp v0.28.0`)**:
+  - Added `aeon_archive_page` and `delgadologic_battery_standby_audit` (`64` exact unique tools, `1:1` handler bijection, `0` dead branches).
+
+---
+
+## OmniHub `v1.4.0` (`x64` + `ARM64`) — Stable (2026-12-26)
+
+- **Installers & Packages**:
+  - `OmniHubSetup.exe` (`x64` · `10,635,264` bytes · SHA-256 `EECBC438B0D0D2D8C8A449D1A737F91E02F2D7DBD5B8932CB286E6D2374A5A15`)
+  - `DelgadoLogic.OmniHub_1.4.0.0_x64.msix` (`6,898,390` bytes · SHA-256 `A6435C01D6003B842809A6EC7C18F4FA9E05FDCF049536291D04E18297CECF0E`)
+  - `DelgadoLogic.OmniHub_1.4.0.0_arm64.msix` (`6,886,242` bytes · SHA-256 `74A173FD911B49F9F4A76F6A8C69DED7EB7359CCA3B6DC05E707AF06B95559A2`)
+  - `OmniHub_Portable_v1.4.0_win-arm64.zip` (`6,936,532` bytes · SHA-256 `D91B0DF0F18AD5CB20834DAF18233C4C721115ED0254312D2310C126A342C521`)
+
+- **1-Click Encrypted Laptop-to-Laptop Migration Kit (`PcMigrationBundleService` · `.dlmig` + `WinGet`)**:
+  - `DLMIG1` container encrypted with `PBKDF2-HMAC-SHA256` (`600,000` iterations) + `AES-256-GCM` (`<= 128 MiB`, `>= 10`-char passphrase, zero-partial-write in-memory GCM tag & zip-slip verification) packing `winget-packages.json`, `omnihub-settings.json`, `shared_rag.json`, and `aeon-portable-state.json` via `PcMigrationKitCard`, `Ctrl+Alt+Space` QuickLauncher, and `migration.status` RPC, plus CycloneDX 1.6 SBOM supply-chain attestation on `audit.delgadologic.tech`.
+
+---
+
+## LogicFlow `v1.4.0` (`x64` + `ARM64`) — Stable (2026-12-26)
+
+- **Installers & Packages**:
+  - `LogicFlowSetup.exe` (`x64` · `185,272,832` bytes · SHA-256 `D3E1B8EF49A6113B8568DDECACE4EA410A7E92E7EC0140C0D70136CB6CCC0B8F`)
+  - `LogicFlowSetup_arm64.exe` (`arm64` · `177,342,464` bytes · SHA-256 `6E74C4375AC5D2CFA95E0311EDE5071BBAA1232C0A9DCE7EAEF1ECE07D8572EC`)
+  - `DelgadoLogic.LogicFlow_1.4.0.0_x64.msix` (`172,000,695` bytes · SHA-256 `5AB3902C5B00BCEEAD86611E9021FCC268213BE5ABC2B49D7362602252CBC8F9`)
+  - `DelgadoLogic.LogicFlow_1.4.0.0_arm64.msix` (`164,492,663` bytes · SHA-256 `3AA57C4A08CC654CB81DC4D46B80DB9250A46130EFB1D685120367024D506255`)
+
+- **Native Laptop Battery Wear, Cycle-Count & Modern Standby (`S0` Drain) Auditor (`BatteryAndPowerAuditor` — Unlocked at `$0` Free)**:
+  - Read-only Win32 `CallNtPowerInformation(SystemPowerCapabilities)` + `IOCTL_BATTERY_QUERY_INFORMATION` / `IOCTL_BATTERY_QUERY_STATUS` power diagnostics (`lf sys battery --json`, `lf sys migrate --json`, `<250ms` `lf status --json` `hasBattery`/`batteryHealthPct`/`standbyMode`, `PageMonitor` `BatteryAndStandbyCard`, and `WebUtility.HtmlEncode`-sanitized `LF-TECH` Single-PC & Fleet HTML battery tables).
+
+---
+
 ## Aeon Browser `v0.27.0` & `@delgadologic/aeon-mcp v0.27.0` (`62` Tools · `x64` + `ARM64`) — Developer Preview (2026-12-25)
 
 - **Installers & Packages**:
